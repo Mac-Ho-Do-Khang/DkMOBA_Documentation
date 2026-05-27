@@ -92,13 +92,16 @@ $(function(){initNavTree('class_u_dk_game_instance.html','','class_u_dk_game_ins
 </div><!--header-->
 <div class="contents">
 
+<p>Central game instance handling login, session creation/search/join flow, and match bootstrapping.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_dk_game_instance_8h_source.html">DkGameInstance.h</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for UDkGameInstance:</div>
 <div class="dyncontent">
 <div class="center"><img src="class_u_dk_game_instance__inherit__graph.png" border="0" usemap="#a_u_dk_game_instance_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
 <map name="a_u_dk_game_instance_inherit__map" id="a_u_dk_game_instance_inherit__map">
-<area shape="rect" title=" " alt="" coords="5,80,139,107"/>
+<area shape="rect" title="Central game instance handling login, session creation/search/join flow, and match bootstrapping." alt="" coords="5,80,139,107"/>
 <area shape="rect" title=" " alt="" coords="14,5,130,32"/>
 <area shape="poly" title=" " alt="" coords="74,46,75,80,69,79,70,50"/>
 </map>
@@ -108,7 +111,7 @@ Collaboration diagram for UDkGameInstance:</div>
 <div class="dyncontent">
 <div class="center"><img src="class_u_dk_game_instance__coll__graph.png" border="0" usemap="#a_u_dk_game_instance_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="a_u_dk_game_instance_coll__map" id="a_u_dk_game_instance_coll__map">
-<area shape="rect" title=" " alt="" coords="5,80,139,107"/>
+<area shape="rect" title="Central game instance handling login, session creation/search/join flow, and match bootstrapping." alt="" coords="5,80,139,107"/>
 <area shape="rect" title=" " alt="" coords="14,5,130,32"/>
 <area shape="poly" title=" " alt="" coords="74,46,75,80,69,79,70,50"/>
 </map>
@@ -181,7 +184,8 @@ Private Attributes</h2></td></tr>
 <tr class="memdesc:a6dbb21320ca2a8605494fd3c99e8878c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The game level to load when the match starts.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><dl class="section note"><dt>Note</dt><dd>Need to configure Edit -&gt; Project Settings -&gt; Project - Maps &amp; Modes -&gt; Game Instance Class: Blueprint subclassed from this class. </dd></dl>
+<div class="textblock"><p>Central game instance handling login, session creation/search/join flow, and match bootstrapping. </p>
+<dl class="section note"><dt>Note</dt><dd>Need to configure Edit -&gt; Project Settings -&gt; Project - Maps &amp; Modes -&gt; Game Instance Class: Blueprint subclassed from this class. </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a88d3e3d3f304374cf47e2a06a8572a64" name="a88d3e3d3f304374cf47e2a06a8572a64"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a88d3e3d3f304374cf47e2a06a8572a64">&#9670;&#160;</a></span>CancelSessionCreation()</h2>
@@ -210,7 +214,7 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  263</span> </div>
 <div class="line"><span class="lineno">  264</span>    <a class="code hl_function" href="#af0e42427cd38d8ebc557cd8264c10ae3">StartGlobalSessionSearch</a>();</div>
 <div class="line"><span class="lineno">  265</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_ab58d3ca09bece0306995586795273a6e"><div class="ttname"><a href="#ab58d3ca09bece0306995586795273a6e">UDkGameInstance::ServerSessionName</a></div><div class="ttdeci">FString ServerSessionName</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:70</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_ab58d3ca09bece0306995586795273a6e"><div class="ttname"><a href="#ab58d3ca09bece0306995586795273a6e">UDkGameInstance::ServerSessionName</a></div><div class="ttdeci">FString ServerSessionName</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:72</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_af0e42427cd38d8ebc557cd8264c10ae3"><div class="ttname"><a href="#af0e42427cd38d8ebc557cd8264c10ae3">UDkGameInstance::StartGlobalSessionSearch</a></div><div class="ttdeci">void StartGlobalSessionSearch()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:267</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_af289900d618700d65753a3973d386ab8"><div class="ttname"><a href="#af289900d618700d65753a3973d386ab8">UDkGameInstance::StopAllSessionSearching</a></div><div class="ttdeci">void StopAllSessionSearching()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:416</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_a9d43a885eb326bac1e1e06fae49ee44f"><div class="ttname"><a href="class_u_dk_network_statics.html#a9d43a885eb326bac1e1e06fae49ee44f">UDkNetworkStatics::GetSessionPtr</a></div><div class="ttdeci">static IOnlineSessionPtr GetSessionPtr()</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:60</div></div>
@@ -340,8 +344,8 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">   85</span>    }</div>
 <div class="line"><span class="lineno">   86</span>}</div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_a2715d352f9bfb546d1a9c60ca5949e26"><div class="ttname"><a href="#a2715d352f9bfb546d1a9c60ca5949e26">UDkGameInstance::LoginCompleted</a></div><div class="ttdeci">void LoginCompleted(int NumOfLocalPlayers, bool bWasSuccessful, const FUniqueNetId &amp;UserId, const FString &amp;ErrorMessage)</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:88</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a2b1021fcae06838619d75f78192c49ad"><div class="ttname"><a href="#a2b1021fcae06838619d75f78192c49ad">UDkGameInstance::OnLoginCompleted</a></div><div class="ttdeci">FDkOnLoginCompletedDelegate OnLoginCompleted</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:45</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a5c3079ad8a65ae3a609d1361a2b08ad2"><div class="ttname"><a href="#a5c3079ad8a65ae3a609d1361a2b08ad2">UDkGameInstance::LoggingInDelegateHandle</a></div><div class="ttdeci">FDelegateHandle LoggingInDelegateHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:53</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a2b1021fcae06838619d75f78192c49ad"><div class="ttname"><a href="#a2b1021fcae06838619d75f78192c49ad">UDkGameInstance::OnLoginCompleted</a></div><div class="ttdeci">FDkOnLoginCompletedDelegate OnLoginCompleted</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:47</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a5c3079ad8a65ae3a609d1361a2b08ad2"><div class="ttname"><a href="#a5c3079ad8a65ae3a609d1361a2b08ad2">UDkGameInstance::LoggingInDelegateHandle</a></div><div class="ttdeci">FDelegateHandle LoggingInDelegateHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:55</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_a1d06a6dbe75350baf10ef3a4d0da622b"><div class="ttname"><a href="class_u_dk_network_statics.html#a1d06a6dbe75350baf10ef3a4d0da622b">UDkNetworkStatics::GetIdentityPtr</a></div><div class="ttdeci">static IOnlineIdentityPtr GetIdentityPtr()</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:66</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="class_u_dk_network_statics.html#a1d06a6dbe75350baf10ef3a4d0da622b">UDkNetworkStatics::GetIdentityPtr()</a>, <a class="el" href="#a5c3079ad8a65ae3a609d1361a2b08ad2">LoggingInDelegateHandle</a>, <a class="el" href="#a2715d352f9bfb546d1a9c60ca5949e26">LoginCompleted()</a>, and <a class="el" href="#a2b1021fcae06838619d75f78192c49ad">OnLoginCompleted</a>.</p>
@@ -425,7 +429,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  167</span>    }</div>
 <div class="line"><span class="lineno">  168</span>}</div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_aeb3b8452ca0513e688e754cd8de455af"><div class="ttname"><a href="#aeb3b8452ca0513e688e754cd8de455af">UDkGameInstance::OnSessionCreated</a></div><div class="ttdeci">void OnSessionCreated(FName SessionName, bool bWasSuccessful)</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:170</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_af0bc51d20f2e089de8d7c64da6c95dbe"><div class="ttname"><a href="#af0bc51d20f2e089de8d7c64da6c95dbe">UDkGameInstance::ServerSessionPort</a></div><div class="ttdeci">int ServerSessionPort</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:72</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_af0bc51d20f2e089de8d7c64da6c95dbe"><div class="ttname"><a href="#af0bc51d20f2e089de8d7c64da6c95dbe">UDkGameInstance::ServerSessionPort</a></div><div class="ttdeci">int ServerSessionPort</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:74</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_afb9de7eed2ac8b051ab841ac88aaed5d"><div class="ttname"><a href="#afb9de7eed2ac8b051ab841ac88aaed5d">UDkGameInstance::TerminateSessionServer</a></div><div class="ttdeci">void TerminateSessionServer()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:192</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_a2e21100011852822757c3b6db26c9a4a"><div class="ttname"><a href="class_u_dk_network_statics.html#a2e21100011852822757c3b6db26c9a4a">UDkNetworkStatics::GetSessionNameStr</a></div><div class="ttdeci">static FString GetSessionNameStr()</div><div class="ttdoc">Returns the session name as a string for command line arguments.</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:30</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_a55aa72d721fda2bdd174d8f0199b1bf3"><div class="ttname"><a href="class_u_dk_network_statics.html#a55aa72d721fda2bdd174d8f0199b1bf3">UDkNetworkStatics::GetSessionSearchIdStr</a></div><div class="ttdeci">static FString GetSessionSearchIdStr()</div><div class="ttdoc">Returns the session search ID as a string for command line arguments.</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:40</div></div>
@@ -684,7 +688,7 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">  503</span> </div>
 <div class="line"><span class="lineno">  504</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">  505</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a8fa0651b56f699a791a1123a6298df9e"><div class="ttname"><a href="#a8fa0651b56f699a791a1123a6298df9e">UDkGameInstance::SessionSearch</a></div><div class="ttdeci">TSharedPtr&lt; FOnlineSessionSearch &gt; SessionSearch</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:152</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a8fa0651b56f699a791a1123a6298df9e"><div class="ttname"><a href="#a8fa0651b56f699a791a1123a6298df9e">UDkGameInstance::SessionSearch</a></div><div class="ttdeci">TSharedPtr&lt; FOnlineSessionSearch &gt; SessionSearch</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:154</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_ab35429bdca7857f54b43bd1afb775b36"><div class="ttname"><a href="#ab35429bdca7857f54b43bd1afb775b36">UDkGameInstance::JoinSessionWithSearchResult</a></div><div class="ttdeci">void JoinSessionWithSearchResult(const FOnlineSessionSearchResult &amp;SearchResult)</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:452</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#ab35429bdca7857f54b43bd1afb775b36">JoinSessionWithSearchResult()</a>, and <a class="el" href="#a8fa0651b56f699a791a1123a6298df9e">SessionSearch</a>.</p>
@@ -779,7 +783,7 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">  481</span>    }</div>
 <div class="line"><span class="lineno">  482</span>}</div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_a077b00c6b476d70609e7c5768bcad8f8"><div class="ttname"><a href="#a077b00c6b476d70609e7c5768bcad8f8">UDkGameInstance::OnJoinSessionCompleted</a></div><div class="ttdeci">void OnJoinSessionCompleted(FName SessionName, EOnJoinSessionCompleteResult::Type Result, int Port)</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:349</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a4119608cdd7d5840f643d3d419d72b61"><div class="ttname"><a href="#a4119608cdd7d5840f643d3d419d72b61">UDkGameInstance::OnJoinSessionFailed</a></div><div class="ttdeci">FDkOnJoinSessionFailedDelegate OnJoinSessionFailed</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:95</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a4119608cdd7d5840f643d3d419d72b61"><div class="ttname"><a href="#a4119608cdd7d5840f643d3d419d72b61">UDkGameInstance::OnJoinSessionFailed</a></div><div class="ttdeci">FDkOnJoinSessionFailedDelegate OnJoinSessionFailed</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:97</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_a6615df6ba38fe7c6558c9fc13fa8ec97"><div class="ttname"><a href="class_u_dk_network_statics.html#a6615df6ba38fe7c6558c9fc13fa8ec97">UDkNetworkStatics::GetSessionNameKey</a></div><div class="ttdeci">static FName GetSessionNameKey()</div><div class="ttdoc">Returns the session name key used for command line arguments.</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:35</div></div>
 <div class="ttc" id="aclass_u_dk_network_statics_html_ad9ffbcf76f50648bfdcdc3396d736584"><div class="ttname"><a href="class_u_dk_network_statics.html#ad9ffbcf76f50648bfdcdc3396d736584">UDkNetworkStatics::GetPortKey</a></div><div class="ttdeci">static FName GetPortKey()</div><div class="ttdoc">Returns the session port key used for command line arguments.</div><div class="ttdef"><b>Definition</b> DkNetworkStatics.cpp:55</div></div>
 </div><!-- fragment -->
@@ -1290,7 +1294,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  564</span>    UE_LOG(LogTemp, Warning, TEXT(<span class="stringliteral">&quot;Search session timed out after %f seconds&quot;</span>), <a class="code hl_variable" href="#aa80fdf96cf395c8b17c0c8a5b6ded369">SearchCreatedSessionTimeoutDuration</a>);</div>
 <div class="line"><span class="lineno">  565</span>    <a class="code hl_function" href="#a2940303300c941f3211f90a521d384bd">StopSearchingCreatedSession</a>();</div>
 <div class="line"><span class="lineno">  566</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_aa80fdf96cf395c8b17c0c8a5b6ded369"><div class="ttname"><a href="#aa80fdf96cf395c8b17c0c8a5b6ded369">UDkGameInstance::SearchCreatedSessionTimeoutDuration</a></div><div class="ttdeci">float SearchCreatedSessionTimeoutDuration</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:141</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_aa80fdf96cf395c8b17c0c8a5b6ded369"><div class="ttname"><a href="#aa80fdf96cf395c8b17c0c8a5b6ded369">UDkGameInstance::SearchCreatedSessionTimeoutDuration</a></div><div class="ttdeci">float SearchCreatedSessionTimeoutDuration</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:143</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#aa80fdf96cf395c8b17c0c8a5b6ded369">SearchCreatedSessionTimeoutDuration</a>, and <a class="el" href="#a2940303300c941f3211f90a521d384bd">StopSearchingCreatedSession()</a>.</p>
 
@@ -1368,7 +1372,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  345</span>        SessionPtr-&gt;OnFindSessionsCompleteDelegates.RemoveAll(<span class="keyword">this</span>);</div>
 <div class="line"><span class="lineno">  346</span>    }</div>
 <div class="line"><span class="lineno">  347</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a967e9e8c225682c7f5e0c9f39178ef85"><div class="ttname"><a href="#a967e9e8c225682c7f5e0c9f39178ef85">UDkGameInstance::OnGlobalSessionSearchCompleted</a></div><div class="ttdeci">FDkOnGlobalSessionSearchCompletedDelegate OnGlobalSessionSearchCompleted</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:97</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a967e9e8c225682c7f5e0c9f39178ef85"><div class="ttname"><a href="#a967e9e8c225682c7f5e0c9f39178ef85">UDkGameInstance::OnGlobalSessionSearchCompleted</a></div><div class="ttdeci">FDkOnGlobalSessionSearchCompletedDelegate OnGlobalSessionSearchCompleted</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:99</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="class_u_dk_network_statics.html#a6615df6ba38fe7c6558c9fc13fa8ec97">UDkNetworkStatics::GetSessionNameKey()</a>, <a class="el" href="class_u_dk_network_statics.html#a9d43a885eb326bac1e1e06fae49ee44f">UDkNetworkStatics::GetSessionPtr()</a>, <a class="el" href="#a967e9e8c225682c7f5e0c9f39178ef85">OnGlobalSessionSearchCompleted</a>, and <a class="el" href="#a8fa0651b56f699a791a1123a6298df9e">SessionSearch</a>.</p>
 
@@ -1448,11 +1452,11 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  188</span>        SessionPtr-&gt;OnCreateSessionCompleteDelegates.RemoveAll(<span class="keyword">this</span>);</div>
 <div class="line"><span class="lineno">  189</span>    }</div>
 <div class="line"><span class="lineno">  190</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a1fa3d57d2defa9def08dffc6a4e1f2fb"><div class="ttname"><a href="#a1fa3d57d2defa9def08dffc6a4e1f2fb">UDkGameInstance::LobbyLevel</a></div><div class="ttdeci">TSoftObjectPtr&lt; UWorld &gt; LobbyLevel</div><div class="ttdoc">The lobby level to load when the player starts a match.</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:164</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a3bcc5e1a0684a3304dd8667b51f9e375"><div class="ttname"><a href="#a3bcc5e1a0684a3304dd8667b51f9e375">UDkGameInstance::WaitForPlayerJoinTimeout</a></div><div class="ttdeci">float WaitForPlayerJoinTimeout</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:83</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a1fa3d57d2defa9def08dffc6a4e1f2fb"><div class="ttname"><a href="#a1fa3d57d2defa9def08dffc6a4e1f2fb">UDkGameInstance::LobbyLevel</a></div><div class="ttdeci">TSoftObjectPtr&lt; UWorld &gt; LobbyLevel</div><div class="ttdoc">The lobby level to load when the player starts a match.</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:166</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a3bcc5e1a0684a3304dd8667b51f9e375"><div class="ttname"><a href="#a3bcc5e1a0684a3304dd8667b51f9e375">UDkGameInstance::WaitForPlayerJoinTimeout</a></div><div class="ttdeci">float WaitForPlayerJoinTimeout</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:85</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_a4d1ed94e7fe8ec52bb7e1efc39289530"><div class="ttname"><a href="#a4d1ed94e7fe8ec52bb7e1efc39289530">UDkGameInstance::LoadLevelAndListen</a></div><div class="ttdeci">void LoadLevelAndListen(TSoftObjectPtr&lt; UWorld &gt; LevelToLoad)</div><div class="ttdoc">Loads the specified level and listens for incoming connections.</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:6</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_a85cf3a61cbbebdbc52d86154ad0e3562"><div class="ttname"><a href="#a85cf3a61cbbebdbc52d86154ad0e3562">UDkGameInstance::OnWaitForPlayerJoinTimeoutReached</a></div><div class="ttdeci">void OnWaitForPlayerJoinTimeoutReached()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:215</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_aba3ab9e8f4dd2c08c911f071d99ee918"><div class="ttname"><a href="#aba3ab9e8f4dd2c08c911f071d99ee918">UDkGameInstance::WaitForPlayerJoinTimeoutHandle</a></div><div class="ttdeci">FTimerHandle WaitForPlayerJoinTimeoutHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:80</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_aba3ab9e8f4dd2c08c911f071d99ee918"><div class="ttname"><a href="#aba3ab9e8f4dd2c08c911f071d99ee918">UDkGameInstance::WaitForPlayerJoinTimeoutHandle</a></div><div class="ttdeci">FTimerHandle WaitForPlayerJoinTimeoutHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:82</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="class_u_dk_network_statics.html#a9d43a885eb326bac1e1e06fae49ee44f">UDkNetworkStatics::GetSessionPtr()</a>, <a class="el" href="#a4d1ed94e7fe8ec52bb7e1efc39289530">LoadLevelAndListen()</a>, <a class="el" href="#a1fa3d57d2defa9def08dffc6a4e1f2fb">LobbyLevel</a>, <a class="el" href="#a85cf3a61cbbebdbc52d86154ad0e3562">OnWaitForPlayerJoinTimeoutReached()</a>, <a class="el" href="#afb9de7eed2ac8b051ab841ac88aaed5d">TerminateSessionServer()</a>, <a class="el" href="#a3bcc5e1a0684a3304dd8667b51f9e375">WaitForPlayerJoinTimeout</a>, and <a class="el" href="#aba3ab9e8f4dd2c08c911f071d99ee918">WaitForPlayerJoinTimeoutHandle</a>.</p>
 
@@ -1707,7 +1711,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  124</span> </div>
 <div class="line"><span class="lineno">  125</span>    <a class="code hl_variable" href="#a2b5c70f94a548ac3ac3dba37deeae338">PlayerRecords</a>.Add(UniqueId);</div>
 <div class="line"><span class="lineno">  126</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a2b5c70f94a548ac3ac3dba37deeae338"><div class="ttname"><a href="#a2b5c70f94a548ac3ac3dba37deeae338">UDkGameInstance::PlayerRecords</a></div><div class="ttdeci">TSet&lt; FUniqueNetIdRepl &gt; PlayerRecords</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:87</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a2b5c70f94a548ac3ac3dba37deeae338"><div class="ttname"><a href="#a2b5c70f94a548ac3ac3dba37deeae338">UDkGameInstance::PlayerRecords</a></div><div class="ttdeci">TSet&lt; FUniqueNetIdRepl &gt; PlayerRecords</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:89</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a2b5c70f94a548ac3ac3dba37deeae338">PlayerRecords</a>, and <a class="el" href="#aba3ab9e8f4dd2c08c911f071d99ee918">WaitForPlayerJoinTimeoutHandle</a>.</p>
 
@@ -2085,8 +2089,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  276</span>        <span class="keyword">true</span></div>
 <div class="line"><span class="lineno">  277</span>    );</div>
 <div class="line"><span class="lineno">  278</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a90d6507ae45f30867d6d615b38b6eb66"><div class="ttname"><a href="#a90d6507ae45f30867d6d615b38b6eb66">UDkGameInstance::GlobalSessionSearchInterval</a></div><div class="ttdeci">float GlobalSessionSearchInterval</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:144</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a99736ed2432011d6b052364b0df19c5d"><div class="ttname"><a href="#a99736ed2432011d6b052364b0df19c5d">UDkGameInstance::GlobalSessionSearchTimerHandle</a></div><div class="ttdeci">FTimerHandle GlobalSessionSearchTimerHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:135</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a90d6507ae45f30867d6d615b38b6eb66"><div class="ttname"><a href="#a90d6507ae45f30867d6d615b38b6eb66">UDkGameInstance::GlobalSessionSearchInterval</a></div><div class="ttdeci">float GlobalSessionSearchInterval</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:146</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a99736ed2432011d6b052364b0df19c5d"><div class="ttname"><a href="#a99736ed2432011d6b052364b0df19c5d">UDkGameInstance::GlobalSessionSearchTimerHandle</a></div><div class="ttdeci">FTimerHandle GlobalSessionSearchTimerHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:137</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_aeb1c195134cdb4e1a81dd7d6b7d4aef0"><div class="ttname"><a href="#aeb1c195134cdb4e1a81dd7d6b7d4aef0">UDkGameInstance::SearchGlobalSessions</a></div><div class="ttdeci">void SearchGlobalSessions()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:538</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a90d6507ae45f30867d6d615b38b6eb66">GlobalSessionSearchInterval</a>, <a class="el" href="#a99736ed2432011d6b052364b0df19c5d">GlobalSessionSearchTimerHandle</a>, and <a class="el" href="#aeb1c195134cdb4e1a81dd7d6b7d4aef0">SearchGlobalSessions()</a>.</p>
@@ -2143,7 +2147,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   24</span>        <a class="code hl_function" href="#a4d1ed94e7fe8ec52bb7e1efc39289530">LoadLevelAndListen</a>(<a class="code hl_variable" href="#a6dbb21320ca2a8605494fd3c99e8878c">GameLevel</a>);</div>
 <div class="line"><span class="lineno">   25</span>    }</div>
 <div class="line"><span class="lineno">   26</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a6dbb21320ca2a8605494fd3c99e8878c"><div class="ttname"><a href="#a6dbb21320ca2a8605494fd3c99e8878c">UDkGameInstance::GameLevel</a></div><div class="ttdeci">TSoftObjectPtr&lt; UWorld &gt; GameLevel</div><div class="ttdoc">The game level to load when the match starts.</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:168</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a6dbb21320ca2a8605494fd3c99e8878c"><div class="ttname"><a href="#a6dbb21320ca2a8605494fd3c99e8878c">UDkGameInstance::GameLevel</a></div><div class="ttdeci">TSoftObjectPtr&lt; UWorld &gt; GameLevel</div><div class="ttdoc">The game level to load when the match starts.</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:170</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a6dbb21320ca2a8605494fd3c99e8878c">GameLevel</a>, and <a class="el" href="#a4d1ed94e7fe8ec52bb7e1efc39289530">LoadLevelAndListen()</a>.</p>
 <div class="dynheader">
@@ -2208,9 +2212,9 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">  412</span>        <a class="code hl_variable" href="#aa80fdf96cf395c8b17c0c8a5b6ded369">SearchCreatedSessionTimeoutDuration</a></div>
 <div class="line"><span class="lineno">  413</span>    );</div>
 <div class="line"><span class="lineno">  414</span>}</div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a58c0a6654b2496c09ec6059622f0b2f0"><div class="ttname"><a href="#a58c0a6654b2496c09ec6059622f0b2f0">UDkGameInstance::SearchCreatedSessionTimerHandle</a></div><div class="ttdeci">FTimerHandle SearchCreatedSessionTimerHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:131</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_a74e49b48e1b7a41293dadeba8a2cba31"><div class="ttname"><a href="#a74e49b48e1b7a41293dadeba8a2cba31">UDkGameInstance::SearchCreatedSessionInterval</a></div><div class="ttdeci">float SearchCreatedSessionInterval</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:138</div></div>
-<div class="ttc" id="aclass_u_dk_game_instance_html_aaeee8218f1c3ad2120e548241a7be00e"><div class="ttname"><a href="#aaeee8218f1c3ad2120e548241a7be00e">UDkGameInstance::SearchCreatedSessionTimeoutHandle</a></div><div class="ttdeci">FTimerHandle SearchCreatedSessionTimeoutHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:133</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a58c0a6654b2496c09ec6059622f0b2f0"><div class="ttname"><a href="#a58c0a6654b2496c09ec6059622f0b2f0">UDkGameInstance::SearchCreatedSessionTimerHandle</a></div><div class="ttdeci">FTimerHandle SearchCreatedSessionTimerHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:133</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_a74e49b48e1b7a41293dadeba8a2cba31"><div class="ttname"><a href="#a74e49b48e1b7a41293dadeba8a2cba31">UDkGameInstance::SearchCreatedSessionInterval</a></div><div class="ttdeci">float SearchCreatedSessionInterval</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:140</div></div>
+<div class="ttc" id="aclass_u_dk_game_instance_html_aaeee8218f1c3ad2120e548241a7be00e"><div class="ttname"><a href="#aaeee8218f1c3ad2120e548241a7be00e">UDkGameInstance::SearchCreatedSessionTimeoutHandle</a></div><div class="ttdeci">FTimerHandle SearchCreatedSessionTimeoutHandle</div><div class="ttdef"><b>Definition</b> DkGameInstance.h:135</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_ad34e64f3023268a33fc6b6f11030b894"><div class="ttname"><a href="#ad34e64f3023268a33fc6b6f11030b894">UDkGameInstance::OnSearchCreatedSessionTimeoutReached</a></div><div class="ttdeci">void OnSearchCreatedSessionTimeoutReached()</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:562</div></div>
 <div class="ttc" id="aclass_u_dk_game_instance_html_affa4b0e33f6571f41bb5029f5e9ab66a"><div class="ttname"><a href="#affa4b0e33f6571f41bb5029f5e9ab66a">UDkGameInstance::SearchCreatedSession</a></div><div class="ttdeci">void SearchCreatedSession(FGuid SessionSearchId)</div><div class="ttdef"><b>Definition</b> DkGameInstance.cpp:507</div></div>
 </div><!-- fragment -->
@@ -2645,7 +2649,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  144</span>{ 2.f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  146</span>{ 2.f };</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="#af0e42427cd38d8ebc557cd8264c10ae3">StartGlobalSessionSearch()</a>.</p>
 
@@ -2840,7 +2844,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  138</span>{ 1.f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  140</span>{ 1.f };</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="#a72af813e77ce6dc7eec2a1cbff3da330">StartSearchingCreatedSession()</a>.</p>
 
@@ -2865,7 +2869,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  141</span>{ 30.f };</div>
+<div class="fragment"><div class="line"><span class="lineno">  143</span>{ 30.f };</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="#ad34e64f3023268a33fc6b6f11030b894">OnSearchCreatedSessionTimeoutReached()</a>, and <a class="el" href="#a72af813e77ce6dc7eec2a1cbff3da330">StartSearchingCreatedSession()</a>.</p>
 
@@ -3010,7 +3014,7 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   83</span>{ 30.f };</div>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>{ 30.f };</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="#aeb3b8452ca0513e688e754cd8de455af">OnSessionCreated()</a>, and <a class="el" href="#a85cf3a61cbbebdbc52d86154ad0e3562">OnWaitForPlayerJoinTimeoutReached()</a>.</p>
 

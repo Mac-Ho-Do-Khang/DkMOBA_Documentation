@@ -1,5 +1,5 @@
 <map id="UDkPassiveGameplayAbility" name="UDkPassiveGameplayAbility">
-<area shape="rect" id="Node000001" title=" " alt="" coords="86,155,276,181"/>
+<area shape="rect" id="Node000001" title="Base gameplay ability type for passive abilities that activate from gameplay tags instead of player i..." alt="" coords="86,155,276,181"/>
 <area shape="rect" id="Node000004" href="$class_u_dk_gameplay_ability___die.html" title="Passive Gameplay Ability triggered when the owning character&#39;s health reaches zero." alt="" coords="5,237,176,264"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="158,191,106,239,103,235,153,192"/>
 <area shape="rect" id="Node000005" href="$class_u_dk_gameplay_ability___launched.html" title="Passive Gameplay Ability that applies a launch impulse to the owning character when activated." alt="" coords="200,229,344,272"/>

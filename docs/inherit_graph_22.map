@@ -14,7 +14,7 @@
 <area shape="poly" id="edge84_Node000001_Node000006" title=" " alt="" coords="330,242,427,272,421,273,330,248"/>
 <area shape="rect" id="Node000007" href="$class_u_dk_gameplay_ability___upper_cut.html" title="Gameplay Ability implementing a chained upper&#45;cut attack that launches hit targets into the air." alt="" coords="424,339,568,381"/>
 <area shape="poly" id="edge85_Node000001_Node000007" title=" " alt="" coords="295,248,344,287,402,324,428,338,423,338,400,329,341,291,294,253"/>
-<area shape="rect" id="Node000008" href="$class_u_dk_passive_gameplay_ability.html" title=" " alt="" coords="401,405,591,432"/>
+<area shape="rect" id="Node000008" href="$class_u_dk_passive_gameplay_ability.html" title="Base gameplay ability type for passive abilities that activate from gameplay tags instead of player i..." alt="" coords="401,405,591,432"/>
 <area shape="poly" id="edge86_Node000001_Node000008" title=" " alt="" coords="283,251,331,322,364,359,402,391,427,405,421,405,400,396,360,363,326,325,281,256"/>
 <area shape="rect" id="Node000009" href="$class_u_dk_gameplay_ability___die.html" title="Passive Gameplay Ability triggered when the owning character&#39;s health reaches zero." alt="" coords="639,376,810,403"/>
 <area shape="poly" id="edge87_Node000008_Node000009" title=" " alt="" coords="607,402,636,401,641,400,607,407"/>

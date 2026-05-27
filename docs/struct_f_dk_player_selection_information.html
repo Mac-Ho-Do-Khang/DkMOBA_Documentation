@@ -92,13 +92,16 @@ $(function(){initNavTree('struct_f_dk_player_selection_information.html','','str
 </div><!--header-->
 <div class="contents">
 
+<p>Replicated player-selection payload storing slot, identity, and chosen character definition.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_dk_player_information_types_8h_source.html">DkPlayerInformationTypes.h</a>&gt;</code></p>
 <div class="dynheader">
 Collaboration diagram for FDkPlayerSelectionInformation:</div>
 <div class="dyncontent">
 <div class="center"><img src="struct_f_dk_player_selection_information__coll__graph.png" border="0" usemap="#a_f_dk_player_selection_information_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="a_f_dk_player_selection_information_coll__map" id="a_f_dk_player_selection_information_coll__map">
-<area shape="rect" title=" " alt="" coords="20,180,222,207"/>
+<area shape="rect" title="Replicated player&#45;selection payload storing slot, identity, and chosen character definition." alt="" coords="20,180,222,207"/>
 <area shape="rect" href="class_u_dk_primary_d_a___character_definition.html" title="Primary Data Asset representing information about a playable character in the game." alt="" coords="5,81,237,108"/>
 <area shape="poly" title=" " alt="" coords="123,122,124,181,118,179,119,125"/>
 <area shape="rect" title=" " alt="" coords="52,5,190,32"/>
@@ -143,7 +146,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a445fd1f605f2658c66d74241bdc06caa" id="r_a445fd1f605f2658c66d74241bdc06caa"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="class_u_dk_primary_d_a___character_definition.html">UDkPrimaryDA_CharacterDefinition</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a></td></tr>
 <tr class="memdesc:a445fd1f605f2658c66d74241bdc06caa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The character definition selected by the player.  <br /></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Replicated player-selection payload storing slot, identity, and chosen character definition. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a837385c5bf55c5523a2e4938522e0865" name="a837385c5bf55c5523a2e4938522e0865"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a837385c5bf55c5523a2e4938522e0865">&#9670;&#160;</a></span>FDkPlayerSelectionInformation() <span class="overload">[1/2]</span></h2>
 
@@ -161,11 +166,11 @@ Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">    6</span>    : <a class="code hl_variable" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>{ <a class="code hl_function" href="#a37b9d5ef7d4e29659a0988ed8ab32279">GetInvalidSlot</a>() }, <a class="code hl_variable" href="#a5e3ee5d6ce99c19040c96ace1b1b7196">PlayerId</a>{ FUniqueNetIdRepl::Invalid() }, <a class="code hl_variable" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>{}, <a class="code hl_variable" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>{}</div>
 <div class="line"><span class="lineno">    7</span>{</div>
 <div class="line"><span class="lineno">    8</span>}</div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a37b9d5ef7d4e29659a0988ed8ab32279"><div class="ttname"><a href="#a37b9d5ef7d4e29659a0988ed8ab32279">FDkPlayerSelectionInformation::GetInvalidSlot</a></div><div class="ttdeci">static uint8 GetInvalidSlot()</div><div class="ttdoc">Returns the invalid slot value.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:20</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a445fd1f605f2658c66d74241bdc06caa"><div class="ttname"><a href="#a445fd1f605f2658c66d74241bdc06caa">FDkPlayerSelectionInformation::CharacterDefinition</a></div><div class="ttdeci">const UDkPrimaryDA_CharacterDefinition * CharacterDefinition</div><div class="ttdoc">The character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:62</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a5e3ee5d6ce99c19040c96ace1b1b7196"><div class="ttname"><a href="#a5e3ee5d6ce99c19040c96ace1b1b7196">FDkPlayerSelectionInformation::PlayerId</a></div><div class="ttdeci">FUniqueNetIdRepl PlayerId</div><div class="ttdoc">The unique net id of the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:54</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a73cecc017cc066e9c6704b7fe7ec88a1"><div class="ttname"><a href="#a73cecc017cc066e9c6704b7fe7ec88a1">FDkPlayerSelectionInformation::PlayerSlot</a></div><div class="ttdeci">uint8 PlayerSlot</div><div class="ttdoc">The player slot assigned to the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:50</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a9f58682f5d1020974e269b0adee9a38e"><div class="ttname"><a href="#a9f58682f5d1020974e269b0adee9a38e">FDkPlayerSelectionInformation::PlayerName</a></div><div class="ttdeci">FString PlayerName</div><div class="ttdoc">The name of the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:58</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a37b9d5ef7d4e29659a0988ed8ab32279"><div class="ttname"><a href="#a37b9d5ef7d4e29659a0988ed8ab32279">FDkPlayerSelectionInformation::GetInvalidSlot</a></div><div class="ttdeci">static uint8 GetInvalidSlot()</div><div class="ttdoc">Returns the invalid slot value.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:23</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a445fd1f605f2658c66d74241bdc06caa"><div class="ttname"><a href="#a445fd1f605f2658c66d74241bdc06caa">FDkPlayerSelectionInformation::CharacterDefinition</a></div><div class="ttdeci">const UDkPrimaryDA_CharacterDefinition * CharacterDefinition</div><div class="ttdoc">The character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:65</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a5e3ee5d6ce99c19040c96ace1b1b7196"><div class="ttname"><a href="#a5e3ee5d6ce99c19040c96ace1b1b7196">FDkPlayerSelectionInformation::PlayerId</a></div><div class="ttdeci">FUniqueNetIdRepl PlayerId</div><div class="ttdoc">The unique net id of the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:57</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a73cecc017cc066e9c6704b7fe7ec88a1"><div class="ttname"><a href="#a73cecc017cc066e9c6704b7fe7ec88a1">FDkPlayerSelectionInformation::PlayerSlot</a></div><div class="ttdeci">uint8 PlayerSlot</div><div class="ttdoc">The player slot assigned to the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:53</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a9f58682f5d1020974e269b0adee9a38e"><div class="ttname"><a href="#a9f58682f5d1020974e269b0adee9a38e">FDkPlayerSelectionInformation::PlayerName</a></div><div class="ttdeci">FString PlayerName</div><div class="ttdoc">The name of the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:61</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>, <a class="el" href="#a37b9d5ef7d4e29659a0988ed8ab32279">GetInvalidSlot()</a>, <a class="el" href="#a5e3ee5d6ce99c19040c96ace1b1b7196">PlayerId</a>, <a class="el" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>, and <a class="el" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>.</p>
 <div class="dynheader">
@@ -237,7 +242,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the character definition selected by the player. </p>
-<div class="fragment"><div class="line"><span class="lineno">   35</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   38</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>.</p>
 
@@ -292,7 +297,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the invalid slot value. </p>
-<div class="fragment"><div class="line"><span class="lineno">   20</span>{ <span class="keywordflow">return</span> uint8{ 255 }; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   23</span>{ <span class="keywordflow">return</span> uint8{ 255 }; }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="#a837385c5bf55c5523a2e4938522e0865">FDkPlayerSelectionInformation()</a>, and <a class="el" href="#a9837ba8f237486ca087be7a4da016462">IsValid()</a>.</p>
 <div class="dynheader">
@@ -334,7 +339,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the player id. </p>
-<div class="fragment"><div class="line"><span class="lineno">   29</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a5e3ee5d6ce99c19040c96ace1b1b7196">PlayerId</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a5e3ee5d6ce99c19040c96ace1b1b7196">PlayerId</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a5e3ee5d6ce99c19040c96ace1b1b7196">PlayerId</a>.</p>
 
@@ -380,7 +385,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the player name. </p>
-<div class="fragment"><div class="line"><span class="lineno">   32</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>.</p>
 
@@ -410,7 +415,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Returns the player slot. </p>
-<div class="fragment"><div class="line"><span class="lineno">   26</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>.</p>
 
@@ -445,7 +450,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   55</span>    <span class="keywordflow">return</span> InPlayerState-&gt;GetUniqueId() == <a class="code hl_function" href="#a2313005f89c2f1dfe9b13ff7e9148d01">GetPlayerId</a>();</div>
 <div class="line"><span class="lineno">   56</span><span class="preprocessor">#endif</span></div>
 <div class="line"><span class="lineno">   57</span>}</div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a2313005f89c2f1dfe9b13ff7e9148d01"><div class="ttname"><a href="#a2313005f89c2f1dfe9b13ff7e9148d01">FDkPlayerSelectionInformation::GetPlayerId</a></div><div class="ttdeci">FUniqueNetIdRepl GetPlayerId() const</div><div class="ttdoc">Returns the player id.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:29</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a2313005f89c2f1dfe9b13ff7e9148d01"><div class="ttname"><a href="#a2313005f89c2f1dfe9b13ff7e9148d01">FDkPlayerSelectionInformation::GetPlayerId</a></div><div class="ttdeci">FUniqueNetIdRepl GetPlayerId() const</div><div class="ttdoc">Returns the player id.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:32</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a2313005f89c2f1dfe9b13ff7e9148d01">GetPlayerId()</a>, and <a class="el" href="#a9f58682f5d1020974e269b0adee9a38e">PlayerName</a>.</p>
 
@@ -555,7 +560,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Sets the character definition selected by the player. </p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>{ <a class="code hl_variable" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a> = InCharacterDefinition; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>{ <a class="code hl_variable" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a> = InCharacterDefinition; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a445fd1f605f2658c66d74241bdc06caa">CharacterDefinition</a>.</p>
 
@@ -599,7 +604,7 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Sets the player slot. </p>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>{ <a class="code hl_variable" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a> = InSlot; }</div>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>{ <a class="code hl_variable" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a> = InSlot; }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="#a73cecc017cc066e9c6704b7fe7ec88a1">PlayerSlot</a>.</p>
 

@@ -1,5 +1,5 @@
 <map id="UDkCharacterEntryWidget" name="UDkCharacterEntryWidget">
-<area shape="rect" id="Node000001" title=" " alt="" coords="112,180,290,207"/>
+<area shape="rect" id="Node000001" title="List&#45;entry widget representing one selectable hero entry in the lobby character list." alt="" coords="112,180,290,207"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,81,106,108"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,114,184,178,180,181,86,119"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="129,81,272,108"/>

@@ -99,7 +99,7 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="rect" title=" " alt="" coords="76,81,137,108"/>
 <area shape="rect" href="class_a_dk_actor_renderer.html" title="Actor that captures its surroundings into a render target using a Scene Capture Component." alt="" coords="285,5,416,32"/>
 <area shape="poly" title=" " alt="" coords="150,77,255,41,298,31,294,34,256,47,154,81"/>
-<area shape="rect" href="class_a_dk_character_display.html" title=" " alt="" coords="276,56,424,83"/>
+<area shape="rect" href="class_a_dk_character_display.html" title="World actor used by UI scenes to render a preview mesh for a character definition." alt="" coords="276,56,424,83"/>
 <area shape="poly" title=" " alt="" coords="151,88,277,75,274,79,154,92"/>
 <area shape="rect" href="class_a_dk_minion_factory.html" title="Actor responsible for spawning and managing a pool of AI minions at regular intervals." alt="" coords="286,107,415,133"/>
 <area shape="poly" title=" " alt="" coords="151,97,287,112,283,115,153,102"/>
@@ -124,13 +124,13 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="rect" href="class_a_dk_target_actor___line.html" title="Gameplay Ability Target Actor that performs continuous sphere&#45;trace targeting along a line from the o..." alt="" coords="278,309,423,336"/>
 <area shape="poly" title=" " alt="" coords="188,354,285,335,281,338,190,359"/>
 <area shape="rect" title=" " alt="" coords="45,461,168,488"/>
-<area shape="rect" href="class_a_dk_menu_player_controller.html" title=" " alt="" coords="264,512,436,539"/>
+<area shape="rect" href="class_a_dk_menu_player_controller.html" title="Base menu player controller that owns and spawns the menu root widget." alt="" coords="264,512,436,539"/>
 <area shape="poly" title=" " alt="" coords="184,488,285,511,280,512,183,493"/>
 <area shape="rect" href="class_a_dk_player_controller_base.html" title="Base player controller that manages team assignment, input setup, and the gameplay HUD widget." alt="" coords="265,411,436,437"/>
 <area shape="poly" title=" " alt="" coords="183,456,285,437,280,439,184,461"/>
-<area shape="rect" href="class_a_dk_lobby_player_controller.html" title=" " alt="" coords="510,537,686,564"/>
+<area shape="rect" href="class_a_dk_lobby_player_controller.html" title="Lobby player controller that handles team slot changes, hero selection transition,..." alt="" coords="510,537,686,564"/>
 <area shape="poly" title=" " alt="" coords="452,533,513,542,507,542,452,538"/>
-<area shape="rect" href="class_a_dk_main_menu_player_controller.html" title=" " alt="" coords="498,487,698,513"/>
+<area shape="rect" href="class_a_dk_main_menu_player_controller.html" title="Main menu player controller used for front&#45;end interaction before entering the lobby." alt="" coords="498,487,698,513"/>
 <area shape="poly" title=" " alt="" coords="452,512,500,510,495,511,452,518"/>
 <area shape="rect" title=" " alt="" coords="28,208,185,235"/>
 <area shape="poly" title=" " alt="" coords="199,219,285,220,281,223,201,224"/>
@@ -156,30 +156,30 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="rect" title=" " alt="" coords="5,31,133,57"/>
 <area shape="rect" href="class_a_dk_game_mode_base.html" title="Base game mode that handles team&#45;based player spawning and monitors win conditions." alt="" coords="196,5,340,32"/>
 <area shape="poly" title=" " alt="" coords="147,31,198,27,193,29,148,37"/>
-<area shape="rect" href="class_a_dk_main_menu_game_mode.html" title=" " alt="" coords="181,56,355,83"/>
+<area shape="rect" href="class_a_dk_main_menu_game_mode.html" title="Main&#45;menu&#45;only game mode used for front&#45;end UI and session entry flow." alt="" coords="181,56,355,83"/>
 <area shape="poly" title=" " alt="" coords="148,51,183,58,178,58,148,57"/>
-<area shape="rect" href="class_a_dk_lobby_game_mode.html" title=" " alt="" coords="403,5,552,32"/>
+<area shape="rect" href="class_a_dk_lobby_game_mode.html" title="Lobby game mode responsible for pre&#45;match flow before transitioning into gameplay." alt="" coords="403,5,552,32"/>
 <area shape="poly" title=" " alt="" coords="356,16,405,18,400,19,356,21"/>
 </map>
 </td></tr>
 <tr><td><img src="inherit_graph_3.png" border="0" usemap="#a_a_game_session" loading="lazy" alt=""/>
 <map name="a_a_game_session" id="a_a_game_session">
 <area shape="rect" title=" " alt="" coords="5,5,118,32"/>
-<area shape="rect" href="class_a_dk_game_session.html" title=" " alt="" coords="166,5,295,32"/>
+<area shape="rect" href="class_a_dk_game_session.html" title="Custom game session that hooks player registration and auto&#45;login flow for online sessions." alt="" coords="166,5,295,32"/>
 <area shape="poly" title=" " alt="" coords="133,16,168,18,163,19,133,21"/>
 </map>
 </td></tr>
 <tr><td><img src="inherit_graph_4.png" border="0" usemap="#a_a_game_state_base" loading="lazy" alt=""/>
 <map name="a_a_game_state_base" id="a_a_game_state_base">
 <area shape="rect" title=" " alt="" coords="5,5,132,32"/>
-<area shape="rect" href="class_a_dk_game_state_base.html" title=" " alt="" coords="180,5,323,32"/>
+<area shape="rect" href="class_a_dk_game_state_base.html" title="Replicated game state that tracks lobby slot assignments and character selections for all players." alt="" coords="180,5,323,32"/>
 <area shape="poly" title=" " alt="" coords="147,16,182,19,177,19,147,21"/>
 </map>
 </td></tr>
 <tr><td><img src="inherit_graph_5.png" border="0" usemap="#a_a_player_state" loading="lazy" alt=""/>
 <map name="a_a_player_state" id="a_a_player_state">
 <area shape="rect" title=" " alt="" coords="5,5,104,32"/>
-<area shape="rect" href="class_a_dk_player_state.html" title=" " alt="" coords="152,5,267,32"/>
+<area shape="rect" href="class_a_dk_player_state.html" title="Player state extension that mirrors lobby selection info and resolves selected pawn/team data." alt="" coords="152,5,267,32"/>
 <area shape="poly" title=" " alt="" coords="119,16,154,18,148,19,119,21"/>
 </map>
 </td></tr>
@@ -195,7 +195,7 @@ $(function(){initNavTree('hierarchy.html','',''); });
 </td></tr>
 <tr><td><img src="inherit_graph_8.png" border="0" usemap="#a_f_dk_player_selection_information" loading="lazy" alt=""/>
 <map name="a_f_dk_player_selection_information" id="a_f_dk_player_selection_information">
-<area shape="rect" href="struct_f_dk_player_selection_information.html" title=" " alt="" coords="5,5,208,32"/>
+<area shape="rect" href="struct_f_dk_player_selection_information.html" title="Replicated player&#45;selection payload storing slot, identity, and chosen character definition." alt="" coords="5,5,208,32"/>
 </map>
 </td></tr>
 <tr><td><img src="inherit_graph_9.png" border="0" usemap="#a_f_dk_shop_item_collection" loading="lazy" alt=""/>
@@ -221,12 +221,12 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="poly" title=" " alt="" coords="148,101,196,92,358,76,500,69,496,73,359,81,197,97,152,105"/>
 <area shape="rect" href="class_u_dk_ability_gauge_widget.html" title="List&#45;entry widget that displays an ability&#39;s icon, level, and castability state." alt="" coords="226,107,389,133"/>
 <area shape="poly" title=" " alt="" coords="162,118,227,118,223,122,166,122"/>
-<area shape="rect" href="class_u_dk_character_entry_widget.html" title=" " alt="" coords="219,157,396,184"/>
+<area shape="rect" href="class_u_dk_character_entry_widget.html" title="List&#45;entry widget representing one selectable hero entry in the lobby character list." alt="" coords="219,157,396,184"/>
 <area shape="poly" title=" " alt="" coords="155,135,246,155,241,158,158,140"/>
 <area shape="rect" title=" " alt="" coords="27,740,127,767"/>
 <area shape="poly" title=" " alt="" coords="77,724,87,600,107,426,123,337,142,256,166,189,180,163,195,143,208,133,227,125,223,130,211,137,199,147,184,166,171,191,147,257,128,338,113,426,92,600,83,725"/>
 <area shape="poly" title=" " alt="" coords="78,725,89,610,111,450,126,370,145,296,168,235,181,212,195,194,220,179,217,183,198,198,185,215,173,238,150,297,131,371,116,451,94,610,83,725"/>
-<area shape="rect" href="class_u_dk_ability_tooltip_widget.html" title=" " alt="" coords="226,867,389,893"/>
+<area shape="rect" href="class_u_dk_ability_tooltip_widget.html" title="Tooltip widget that displays icon, name, description, cooldown, and mana cost for an ability." alt="" coords="226,867,389,893"/>
 <area shape="poly" title=" " alt="" coords="100,776,144,816,170,836,198,852,228,865,223,867,195,857,167,840,141,820,101,781"/>
 <area shape="rect" href="class_u_dk_actor_renderer_widget.html" title="Abstract widget that manages a world&#45;space render actor and displays its output in a UI image." alt="" coords="221,917,394,944"/>
 <area shape="poly" title=" " alt="" coords="92,778,135,842,164,876,198,903,223,916,218,918,195,908,160,879,131,846,92,783"/>
@@ -248,19 +248,19 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="poly" title=" " alt="" coords="120,771,198,801,252,817,247,820,196,807,122,776"/>
 <area shape="rect" href="class_u_dk_level_gauge_widget.html" title="Widget displaying the player&#39;s current level and experience progress." alt="" coords="228,1323,386,1349"/>
 <area shape="poly" title=" " alt="" coords="81,779,94,896,116,1055,131,1136,150,1209,173,1269,185,1292,199,1309,213,1320,231,1329,225,1329,210,1324,195,1313,181,1295,168,1271,145,1211,126,1137,111,1056,89,897,80,784"/>
-<area shape="rect" href="class_u_dk_lobby_entry_widget.html" title=" " alt="" coords="230,1373,385,1400"/>
+<area shape="rect" href="class_u_dk_lobby_entry_widget.html" title="Main&#45;menu lobby list entry widget that exposes session selection via a clickable row." alt="" coords="230,1373,385,1400"/>
 <area shape="poly" title=" " alt="" coords="80,779,92,906,113,1080,128,1169,147,1250,171,1315,184,1341,199,1359,213,1371,232,1381,227,1380,210,1375,195,1363,180,1343,166,1318,142,1251,123,1170,107,1081,87,907,80,785"/>
-<area shape="rect" href="class_u_dk_lobby_widget.html" title=" " alt="" coords="245,208,370,235"/>
+<area shape="rect" href="class_u_dk_lobby_widget.html" title="Lobby root widget coordinating team selection, hero selection, and start&#45;match actions." alt="" coords="245,208,370,235"/>
 <area shape="poly" title=" " alt="" coords="78,724,91,618,114,475,130,402,148,336,170,282,195,245,218,229,247,221,243,226,220,234,199,249,175,284,153,338,135,403,119,476,96,619,84,725"/>
-<area shape="rect" href="class_u_dk_main_menu_widget.html" title=" " alt="" coords="233,259,382,285"/>
+<area shape="rect" href="class_u_dk_main_menu_widget.html" title="Main menu root widget handling login state, session creation, and lobby browser UI." alt="" coords="233,259,382,285"/>
 <area shape="poly" title=" " alt="" coords="79,724,93,628,118,499,133,435,152,376,172,328,195,295,212,283,234,276,231,280,214,288,199,299,177,331,157,378,139,436,123,500,99,629,85,725"/>
 <area shape="rect" href="class_u_dk_match_stat_widget.html" title="Widget displaying the match progress bar and per&#45;team influence counts." alt="" coords="233,309,382,336"/>
 <area shape="poly" title=" " alt="" coords="75,725,78,649,93,547,108,492,129,439,158,389,195,346,212,334,234,326,231,331,215,339,198,350,162,392,134,441,113,494,98,548,83,650,80,725"/>
 <area shape="rect" href="class_u_dk_over_head_stats_gauge_widget.html" title="Overhead widget displaying a character&#39;s current health and mana bars above their head." alt="" coords="199,360,416,387"/>
 <area shape="poly" title=" " alt="" coords="76,724,82,657,100,569,115,522,135,476,162,434,195,397,215,385,212,389,198,401,166,437,140,478,120,524,105,570,88,658,82,725"/>
-<area shape="rect" href="class_u_dk_player_team_layout_widget.html" title=" " alt="" coords="209,411,406,437"/>
+<area shape="rect" href="class_u_dk_player_team_layout_widget.html" title="Team layout widget that builds and updates player&#45;slot rows for both teams." alt="" coords="209,411,406,437"/>
 <area shape="poly" title=" " alt="" coords="78,724,87,666,107,591,122,552,141,513,166,478,195,447,216,436,213,440,198,451,170,481,146,516,127,554,112,593,92,667,83,725"/>
-<area shape="rect" href="class_u_dk_player_team_slot_widget.html" title=" " alt="" coords="217,461,398,488"/>
+<area shape="rect" href="class_u_dk_player_team_slot_widget.html" title="Team&#45;slot widget that shows player name and selected hero icon with hover&#45;state feedback." alt="" coords="217,461,398,488"/>
 <area shape="poly" title=" " alt="" coords="81,724,93,675,114,614,148,551,169,523,195,498,218,486,215,490,198,502,173,526,152,554,119,616,98,676,86,725"/>
 <area shape="rect" href="class_u_dk_shop_widget.html" title="Widget displaying the shop&#39;s item catalog and crafting combination tree." alt="" coords="248,512,367,539"/>
 <area shape="poly" title=" " alt="" coords="84,724,99,684,122,637,154,589,195,549,220,535,249,528,245,532,222,540,198,553,158,592,127,639,104,686,89,726"/>
@@ -268,11 +268,11 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="poly" title=" " alt="" coords="89,725,131,661,160,627,195,599,219,588,246,581,242,585,221,593,198,604,164,631,135,664,94,727"/>
 <area shape="rect" href="class_u_dk_stats_gauge_widget.html" title="Widget that displays a single gameplay attribute&#39;s current value alongside its icon." alt="" coords="228,613,386,640"/>
 <area shape="poly" title=" " alt="" coords="98,727,141,687,167,667,195,650,230,638,226,642,198,654,170,671,144,691,103,730"/>
-<area shape="rect" href="class_u_dk_team_selection_widget.html" title=" " alt="" coords="220,664,395,691"/>
+<area shape="rect" href="class_u_dk_team_selection_widget.html" title="Team selection slot widget that lets a player claim a lobby slot." alt="" coords="220,664,395,691"/>
 <area shape="poly" title=" " alt="" coords="119,731,196,700,239,689,235,693,198,705,123,735"/>
 <area shape="rect" href="class_u_dk_value_gauge_widget.html" title="Widget displaying a value and its maximum as a progress bar and optional text label." alt="" coords="228,715,387,741"/>
 <area shape="poly" title=" " alt="" coords="141,744,229,735,225,739,144,748"/>
-<area shape="rect" href="class_u_dk_waiting_widget.html" title=" " alt="" coords="241,765,374,792"/>
+<area shape="rect" href="class_u_dk_waiting_widget.html" title="Generic waiting&#45;state widget with informational text and optional cancel action." alt="" coords="241,765,374,792"/>
 <area shape="poly" title=" " alt="" coords="141,758,243,770,239,773,144,763"/>
 <area shape="rect" href="class_u_dk_skeletal_mesh_actor_renderer_widget.html" title="Widget that spawns and manages a ADkSkeletalMeshActorRenderer to display a skeletal mesh inside the U..." alt="" coords="466,909,677,952"/>
 <area shape="poly" title=" " alt="" coords="409,928,468,929,463,932,411,933"/>
@@ -332,7 +332,7 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="rect" title=" " alt="" coords="5,31,177,57"/>
 <area shape="rect" href="class_u_dk_ability_system_statics.html" title="Static helper library providing GAS&#45;related query utilities accessible from both C++ and Blueprints." alt="" coords="225,5,395,32"/>
 <area shape="poly" title=" " alt="" coords="192,30,227,28,222,29,193,35"/>
-<area shape="rect" href="class_u_dk_network_statics.html" title=" " alt="" coords="241,56,379,83"/>
+<area shape="rect" href="class_u_dk_network_statics.html" title="Blueprint/network utility library for session settings, command&#45;line args, and coordinator endpoints." alt="" coords="241,56,379,83"/>
 <area shape="poly" title=" " alt="" coords="192,53,243,61,238,61,192,58"/>
 </map>
 </td></tr>
@@ -353,7 +353,7 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <tr><td><img src="inherit_graph_21.png" border="0" usemap="#a_u_game_instance" loading="lazy" alt=""/>
 <map name="a_u_game_instance" id="a_u_game_instance">
 <area shape="rect" title=" " alt="" coords="5,5,122,32"/>
-<area shape="rect" href="class_u_dk_game_instance.html" title=" " alt="" coords="170,5,303,32"/>
+<area shape="rect" href="class_u_dk_game_instance.html" title="Central game instance handling login, session creation/search/join flow, and match bootstrapping." alt="" coords="170,5,303,32"/>
 <area shape="poly" title=" " alt="" coords="137,16,172,18,167,19,137,21"/>
 </map>
 </td></tr>
@@ -374,7 +374,7 @@ $(function(){initNavTree('hierarchy.html','',''); });
 <area shape="poly" title=" " alt="" coords="330,242,427,272,421,273,330,248"/>
 <area shape="rect" href="class_u_dk_gameplay_ability___upper_cut.html" title="Gameplay Ability implementing a chained upper&#45;cut attack that launches hit targets into the air." alt="" coords="424,339,568,381"/>
 <area shape="poly" title=" " alt="" coords="295,248,344,287,402,324,428,338,423,338,400,329,341,291,294,253"/>
-<area shape="rect" href="class_u_dk_passive_gameplay_ability.html" title=" " alt="" coords="401,405,591,432"/>
+<area shape="rect" href="class_u_dk_passive_gameplay_ability.html" title="Base gameplay ability type for passive abilities that activate from gameplay tags instead of player i..." alt="" coords="401,405,591,432"/>
 <area shape="poly" title=" " alt="" coords="283,251,331,322,364,359,402,391,427,405,421,405,400,396,360,363,326,325,281,256"/>
 <area shape="rect" href="class_u_dk_gameplay_ability___die.html" title="Passive Gameplay Ability triggered when the owning character&#39;s health reaches zero." alt="" coords="639,376,810,403"/>
 <area shape="poly" title=" " alt="" coords="607,402,636,401,641,400,607,407"/>

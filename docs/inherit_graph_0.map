@@ -2,7 +2,7 @@
 <area shape="rect" id="Node000000" title=" " alt="" coords="76,81,137,108"/>
 <area shape="rect" id="Node000001" href="$class_a_dk_actor_renderer.html" title="Actor that captures its surroundings into a render target using a Scene Capture Component." alt="" coords="285,5,416,32"/>
 <area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="150,77,255,41,298,31,294,34,256,47,154,81"/>
-<area shape="rect" id="Node000003" href="$class_a_dk_character_display.html" title=" " alt="" coords="276,56,424,83"/>
+<area shape="rect" id="Node000003" href="$class_a_dk_character_display.html" title="World actor used by UI scenes to render a preview mesh for a character definition." alt="" coords="276,56,424,83"/>
 <area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="151,88,277,75,274,79,154,92"/>
 <area shape="rect" id="Node000004" href="$class_a_dk_minion_factory.html" title="Actor responsible for spawning and managing a pool of AI minions at regular intervals." alt="" coords="286,107,415,133"/>
 <area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="151,97,287,112,283,115,153,102"/>
@@ -27,13 +27,13 @@
 <area shape="rect" id="Node000022" href="$class_a_dk_target_actor___line.html" title="Gameplay Ability Target Actor that performs continuous sphere&#45;trace targeting along a line from the o..." alt="" coords="278,309,423,336"/>
 <area shape="poly" id="edge12_Node000020_Node000022" title=" " alt="" coords="188,354,285,335,281,338,190,359"/>
 <area shape="rect" id="Node000015" title=" " alt="" coords="45,461,168,488"/>
-<area shape="rect" id="Node000016" href="$class_a_dk_menu_player_controller.html" title=" " alt="" coords="264,512,436,539"/>
+<area shape="rect" id="Node000016" href="$class_a_dk_menu_player_controller.html" title="Base menu player controller that owns and spawns the menu root widget." alt="" coords="264,512,436,539"/>
 <area shape="poly" id="edge13_Node000015_Node000016" title=" " alt="" coords="184,488,285,511,280,512,183,493"/>
 <area shape="rect" id="Node000014" href="$class_a_dk_player_controller_base.html" title="Base player controller that manages team assignment, input setup, and the gameplay HUD widget." alt="" coords="265,411,436,437"/>
 <area shape="poly" id="edge16_Node000015_Node000014" title=" " alt="" coords="183,456,285,437,280,439,184,461"/>
-<area shape="rect" id="Node000017" href="$class_a_dk_lobby_player_controller.html" title=" " alt="" coords="510,537,686,564"/>
+<area shape="rect" id="Node000017" href="$class_a_dk_lobby_player_controller.html" title="Lobby player controller that handles team slot changes, hero selection transition,..." alt="" coords="510,537,686,564"/>
 <area shape="poly" id="edge14_Node000016_Node000017" title=" " alt="" coords="452,533,513,542,507,542,452,538"/>
-<area shape="rect" id="Node000018" href="$class_a_dk_main_menu_player_controller.html" title=" " alt="" coords="498,487,698,513"/>
+<area shape="rect" id="Node000018" href="$class_a_dk_main_menu_player_controller.html" title="Main menu player controller used for front&#45;end interaction before entering the lobby." alt="" coords="498,487,698,513"/>
 <area shape="poly" id="edge15_Node000016_Node000018" title=" " alt="" coords="452,512,500,510,495,511,452,518"/>
 <area shape="rect" id="Node000012" title=" " alt="" coords="28,208,185,235"/>
 <area shape="poly" id="edge17_Node000012_Node000007" title=" " alt="" coords="199,219,285,220,281,223,201,224"/>

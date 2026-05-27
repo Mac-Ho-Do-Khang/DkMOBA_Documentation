@@ -92,13 +92,16 @@ $(function(){initNavTree('class_a_dk_game_state_base.html','','class_a_dk_game_s
 </div><!--header-->
 <div class="contents">
 
+<p>Replicated game state that tracks lobby slot assignments and character selections for all players.  
+ <a href="#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_dk_game_state_base_8h_source.html">DkGameStateBase.h</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for ADkGameStateBase:</div>
 <div class="dyncontent">
 <div class="center"><img src="class_a_dk_game_state_base__inherit__graph.png" border="0" usemap="#a_a_dk_game_state_base_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
 <map name="a_a_dk_game_state_base_inherit__map" id="a_a_dk_game_state_base_inherit__map">
-<area shape="rect" title=" " alt="" coords="5,80,149,107"/>
+<area shape="rect" title="Replicated game state that tracks lobby slot assignments and character selections for all players." alt="" coords="5,80,149,107"/>
 <area shape="rect" title=" " alt="" coords="14,5,140,32"/>
 <area shape="poly" title=" " alt="" coords="79,46,80,80,74,79,75,50"/>
 </map>
@@ -108,7 +111,7 @@ Collaboration diagram for ADkGameStateBase:</div>
 <div class="dyncontent">
 <div class="center"><img src="class_a_dk_game_state_base__coll__graph.png" border="0" usemap="#a_a_dk_game_state_base_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="a_a_dk_game_state_base_coll__map" id="a_a_dk_game_state_base_coll__map">
-<area shape="rect" title=" " alt="" coords="5,80,149,107"/>
+<area shape="rect" title="Replicated game state that tracks lobby slot assignments and character selections for all players." alt="" coords="5,80,149,107"/>
 <area shape="rect" title=" " alt="" coords="14,5,140,32"/>
 <area shape="poly" title=" " alt="" coords="79,46,80,80,74,79,75,50"/>
 </map>
@@ -150,7 +153,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a5489f7e723edf7ea029c4a6825b20167" id="r_a5489f7e723edf7ea029c4a6825b20167"><td class="memItemLeft" align="right" valign="top">TArray&lt; <a class="el" href="struct_f_dk_player_selection_information.html">FDkPlayerSelectionInformation</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5489f7e723edf7ea029c4a6825b20167">PlayerSelectionArray</a></td></tr>
 <tr class="memdesc:a5489f7e723edf7ea029c4a6825b20167"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of player selection information for all players in the game.  <br /></td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Replicated game state that tracks lobby slot assignments and character selections for all players. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="adeaecd363853914f367839647edfb1d6" name="adeaecd363853914f367839647edfb1d6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adeaecd363853914f367839647edfb1d6">&#9670;&#160;</a></span>CanStartHeroSelection()</h2>
 
@@ -244,8 +249,8 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  104</span>    }</div>
 <div class="line"><span class="lineno">  105</span>}</div>
 <div class="ttc" id="aclass_a_dk_game_state_base_html_a3f20a35dd649a4b52f62f894adbe1373"><div class="ttname"><a href="#a3f20a35dd649a4b52f62f894adbe1373">ADkGameStateBase::OnPlayerSelectionUpdated</a></div><div class="ttdeci">FDkOnPlayerSelectionUpdatedDelegate OnPlayerSelectionUpdated</div><div class="ttdoc">Delegate called when the player selection information is updated.</div><div class="ttdef"><b>Definition</b> DkGameStateBase.h:24</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_ada790d4cab674f805d8dd3e7d9af0fde"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#ada790d4cab674f805d8dd3e7d9af0fde">FDkPlayerSelectionInformation::SetCharacterDefinition</a></div><div class="ttdeci">void SetCharacterDefinition(const UDkPrimaryDA_CharacterDefinition *InCharacterDefinition)</div><div class="ttdoc">Sets the character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:38</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_aff6ff5e0e50a62ad3a0a46d20ea286d0"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#aff6ff5e0e50a62ad3a0a46d20ea286d0">FDkPlayerSelectionInformation::GetCharacterDefinition</a></div><div class="ttdeci">const UDkPrimaryDA_CharacterDefinition * GetCharacterDefinition() const</div><div class="ttdoc">Returns the character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:35</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_ada790d4cab674f805d8dd3e7d9af0fde"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#ada790d4cab674f805d8dd3e7d9af0fde">FDkPlayerSelectionInformation::SetCharacterDefinition</a></div><div class="ttdeci">void SetCharacterDefinition(const UDkPrimaryDA_CharacterDefinition *InCharacterDefinition)</div><div class="ttdoc">Sets the character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:41</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_aff6ff5e0e50a62ad3a0a46d20ea286d0"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#aff6ff5e0e50a62ad3a0a46d20ea286d0">FDkPlayerSelectionInformation::GetCharacterDefinition</a></div><div class="ttdeci">const UDkPrimaryDA_CharacterDefinition * GetCharacterDefinition() const</div><div class="ttdoc">Returns the character definition selected by the player.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:38</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="struct_f_dk_player_selection_information.html#aff6ff5e0e50a62ad3a0a46d20ea286d0">FDkPlayerSelectionInformation::GetCharacterDefinition()</a>, <a class="el" href="#a3f20a35dd649a4b52f62f894adbe1373">OnPlayerSelectionUpdated</a>, <a class="el" href="#a5489f7e723edf7ea029c4a6825b20167">PlayerSelectionArray</a>, and <a class="el" href="struct_f_dk_player_selection_information.html#ada790d4cab674f805d8dd3e7d9af0fde">FDkPlayerSelectionInformation::SetCharacterDefinition()</a>.</p>
 <div class="dynheader">
@@ -501,7 +506,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   35</span>    <a class="code hl_variable" href="#a3f20a35dd649a4b52f62f894adbe1373">OnPlayerSelectionUpdated</a>.Broadcast(<a class="code hl_variable" href="#a5489f7e723edf7ea029c4a6825b20167">PlayerSelectionArray</a>);</div>
 <div class="line"><span class="lineno">   36</span>}</div>
 <div class="ttc" id="aclass_a_dk_game_state_base_html_aef9741f2e7da001fdff4ecced7edede5"><div class="ttname"><a href="#aef9741f2e7da001fdff4ecced7edede5">ADkGameStateBase::IsSlotOccupied</a></div><div class="ttdeci">bool IsSlotOccupied(uint8 SlotId) const</div><div class="ttdoc">Checks if a given player slot is occupied.</div><div class="ttdef"><b>Definition</b> DkGameStateBase.cpp:61</div></div>
-<div class="ttc" id="astruct_f_dk_player_selection_information_html_a224b92a627fa77385e6b7fec0ae9eafc"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#a224b92a627fa77385e6b7fec0ae9eafc">FDkPlayerSelectionInformation::SetPlayerSlot</a></div><div class="ttdeci">void SetPlayerSlot(uint8 InSlot)</div><div class="ttdoc">Sets the player slot.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:23</div></div>
+<div class="ttc" id="astruct_f_dk_player_selection_information_html_a224b92a627fa77385e6b7fec0ae9eafc"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#a224b92a627fa77385e6b7fec0ae9eafc">FDkPlayerSelectionInformation::SetPlayerSlot</a></div><div class="ttdeci">void SetPlayerSlot(uint8 InSlot)</div><div class="ttdoc">Sets the player slot.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.h:26</div></div>
 <div class="ttc" id="astruct_f_dk_player_selection_information_html_a44a54d28a7e7213c4d0385f0967c631d"><div class="ttname"><a href="struct_f_dk_player_selection_information.html#a44a54d28a7e7213c4d0385f0967c631d">FDkPlayerSelectionInformation::IsForPlayer</a></div><div class="ttdeci">bool IsForPlayer(const APlayerState *InPlayerState) const</div><div class="ttdoc">Returns true if the player information is for the given player state.</div><div class="ttdef"><b>Definition</b> DkPlayerInformationTypes.cpp:44</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="struct_f_dk_player_selection_information.html#a44a54d28a7e7213c4d0385f0967c631d">FDkPlayerSelectionInformation::IsForPlayer()</a>, <a class="el" href="#aef9741f2e7da001fdff4ecced7edede5">IsSlotOccupied()</a>, <a class="el" href="#a3f20a35dd649a4b52f62f894adbe1373">OnPlayerSelectionUpdated</a>, <a class="el" href="#a5489f7e723edf7ea029c4a6825b20167">PlayerSelectionArray</a>, and <a class="el" href="struct_f_dk_player_selection_information.html#a224b92a627fa77385e6b7fec0ae9eafc">FDkPlayerSelectionInformation::SetPlayerSlot()</a>.</p>
