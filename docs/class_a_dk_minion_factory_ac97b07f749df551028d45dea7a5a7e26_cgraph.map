@@ -1,0 +1,26 @@
+<map id="ADkMinionFactory::SpawnNewGroup" name="ADkMinionFactory::SpawnNewGroup">
+<area shape="rect" id="Node000001" title="Spawns a new group of minions at the factory&#39;s spawn spots." alt="" coords="5,101,210,144"/>
+<area shape="rect" id="Node000002" href="$class_a_dk_minion_factory.html#abfa87a196ac37e2bec982a3ec333798a" title="Gets the next available minion from the pool." alt="" coords="276,5,462,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,98,257,58,279,52,275,55,259,62,159,103"/>
+<area shape="rect" id="Node000003" href="$class_a_dk_minion_factory.html#a954f75b96633c979cab9f6eb224fbee8" title="Gets the next spawn spot to use when spawning minions, and updates the index for the next call." alt="" coords="528,131,714,173"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,126,514,144,511,148,210,131"/>
+<area shape="rect" id="Node000004" href="$class_a_dk_a_i_character_minion.html#aad3ed324202e68b0c828eb1326bfa8b2" title="Resets the character&#39;s state to alive." alt="" coords="291,72,446,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="209,109,278,102,273,105,211,114"/>
+<area shape="rect" id="Node000008" href="$class_a_dk_minion_factory.html#aec5d6481cc24ba8ee5b5b231d6671b0a" title="Spawns a number of minions at the factory&#39;s spawn spots." alt="" coords="258,197,480,224"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="174,142,315,191,310,193,173,147"/>
+<area shape="rect" id="Node000005" href="$class_a_dk_character_base.html#ac06ff0385ea2a0ab5be89e738dd7abbd" title="Revives the character immediately by removing dead gameplay tag." alt="" coords="530,64,713,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="447,88,516,88,511,89,448,93"/>
+<area shape="rect" id="Node000006" href="$class_a_dk_character_base.html#a1fe3637d017f8e34a12a591352968006" title="Returns the ability system component associated with this character." alt="" coords="762,97,962,140"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="713,95,750,103,744,103,713,101"/>
+<area shape="rect" id="Node000007" href="$class_u_dk_ability_system_statics.html#a7295c3835ee684730376393c9cbd523f" title="Gets the gameplay tag associated with status of being dead." alt="" coords="777,31,947,73"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="713,70,764,65,759,67,714,75"/>
+<area shape="poly" id="edge8_Node000008_Node000003" title=" " alt="" coords="429,194,515,177,510,178,430,199"/>
+<area shape="rect" id="Node000009" href="$class_a_dk_a_i_character_minion.html#a7454bd62e0275e4718ebb3363d5dec61" title="Applied for listening server in P2P model." alt="" coords="544,197,699,240"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="480,212,531,215,525,216,481,217"/>
+<area shape="rect" id="Node000012" href="$class_a_dk_a_i_character_minion.html#a2f604325c7c0b6342beb99c64fd400db" title="Sets the character&#39;s goal (i.e., a location to move towards)." alt="" coords="544,264,699,307"/>
+<area shape="poly" id="edge12_Node000008_Node000012" title=" " alt="" coords="417,222,535,259,529,259,416,227"/>
+<area shape="rect" id="Node000010" href="$class_a_dk_a_i_character_minion.html#a6ac3c35a7fd646602255d10acc2e7568" title="Applies the appropriate skin based on the character&#39;s team." alt="" coords="765,197,959,240"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="699,216,752,218,747,219,699,221"/>
+<area shape="rect" id="Node000011" href="$class_a_dk_character_base.html#a848f953a61ea582da7e993fb60765010" title="Returns the team ID of this controller for AI perception and team&#45;based logic." alt="" coords="1010,197,1218,240"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="960,216,997,219,992,219,960,221"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="ADkMinionFactory::SpawnMinions" name="ADkMinionFactory::SpawnMinions">
+<area shape="rect" id="Node000001" title="Spawns a number of minions at the factory&#39;s spawn spots." alt="" coords="5,80,228,107"/>
+<area shape="rect" id="Node000002" href="$class_a_dk_minion_factory.html#a954f75b96633c979cab9f6eb224fbee8" title="Gets the next spawn spot to use when spawning minions, and updates the index for the next call." alt="" coords="276,5,462,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,77,273,51,269,54,171,82"/>
+<area shape="rect" id="Node000003" href="$class_a_dk_a_i_character_minion.html#a7454bd62e0275e4718ebb3363d5dec61" title="Applied for listening server in P2P model." alt="" coords="291,72,446,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,91,278,93,273,94,228,96"/>
+<area shape="rect" id="Node000006" href="$class_a_dk_a_i_character_minion.html#a2f604325c7c0b6342beb99c64fd400db" title="Sets the character&#39;s goal (i.e., a location to move towards)." alt="" coords="291,139,446,181"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="170,105,279,135,274,137,170,110"/>
+<area shape="rect" id="Node000004" href="$class_a_dk_a_i_character_minion.html#a6ac3c35a7fd646602255d10acc2e7568" title="Applies the appropriate skin based on the character&#39;s team." alt="" coords="510,72,704,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="446,91,497,93,491,94,447,96"/>
+<area shape="rect" id="Node000005" href="$class_a_dk_character_base.html#a848f953a61ea582da7e993fb60765010" title="Returns the team ID of this controller for AI perception and team&#45;based logic." alt="" coords="752,72,961,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="705,91,739,93,734,94,705,96"/>
+</map>

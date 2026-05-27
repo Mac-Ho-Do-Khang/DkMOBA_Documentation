@@ -1,0 +1,26 @@
+<map id="UDkGameplayAbility_Laser::ActivateAbility" name="UDkGameplayAbility_Laser::ActivateAbility">
+<area shape="rect" id="Node000001" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="5,129,158,172"/>
+<area shape="rect" id="Node000002" href="$class_u_dk_gameplay_ability___laser.html#a0b918a700b988ebcaef58134a59b137b" title="Returns the gameplay tag used to trigger the laser shoot event from the animation notify." alt="" coords="221,96,431,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,138,208,132,203,135,159,143"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___laser.html#a341644bd3be115d6a5a6cf5230b74062" title="Callback function for when the animation notify event for shooting the laser is received." alt="" coords="206,163,446,205"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,158,192,164,188,167,159,164"/>
+<area shape="rect" id="Node000004" href="$class_a_dk_target_actor___line.html#ab364418d258c92643b9e8df3038ad584" title="Configures the settings for the line trace targeting." alt="" coords="509,5,678,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="427,160,444,149,461,127,468,105,474,81,492,58,496,58,500,55,496,62,479,84,473,106,466,130,448,153,429,165"/>
+<area shape="rect" id="Node000006" href="$class_u_dk_base_gameplay_ability.html#a56a2af3be1ee7682e21e4c511f7f60bc" title="Retrieves the team ID of the owning actor for team&#45;based interactions." alt="" coords="507,72,680,115"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="412,160,445,148,493,124,512,119,507,122,495,129,447,153,414,165"/>
+<area shape="rect" id="Node000007" href="$class_u_dk_base_gameplay_ability.html#a89481a5474b0f1af7daa28d136244de9" title="Whether debug visuals for traces should be drawn." alt="" coords="494,163,693,205"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="446,181,481,183,476,185,447,187"/>
+<area shape="rect" id="Node000008" href="$class_u_dk_gameplay_ability___laser.html#ae57221b7c0167b397b588fd7ab7c4c7a" title="Callback function for when the mana attribute changes, used to end the ability if the mana is deplete..." alt="" coords="509,229,678,272"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="414,203,497,226,491,226,414,209"/>
+<area shape="rect" id="Node000009" href="$class_u_dk_gameplay_ability___laser.html#a0673e2547a4412a4e9eb127185dc192d" title="Callback function for when the target data is received from the targeting task, used to apply damage ..." alt="" coords="506,296,682,339"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="359,203,421,242,495,282,510,290,505,290,493,286,419,247,358,208"/>
+<area shape="rect" id="Node000005" href="$class_a_dk_target_actor___line.html#acd793163ba02775236a2151bff13d742" title="Overrides the base implementation to set the team ID for this target actor." alt="" coords="755,5,901,48"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="678,24,743,26,737,27,679,29"/>
+<area shape="poly" id="edge7_Node000007_Node000007" title=" " alt="" coords="550,161,547,153,555,144,570,138,594,136,619,138,635,147,630,147,617,144,594,141,572,143,558,148,553,154,554,163"/>
+<area shape="rect" id="Node000010" href="$class_u_dk_base_gameplay_ability.html#a5cfa765d99d06f2be928c6d91c7a9fc9" title="Applies a push to each of the given target actors in the given direction and strength." alt="" coords="741,296,915,339"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="682,315,728,317,723,317,682,320"/>
+<area shape="rect" id="Node000011" href="$class_u_dk_base_gameplay_ability.html#aaa5b9c52ea171ff3f03ac27f4591cf62" title="Applies a push to the given target actor in the given direction and strength." alt="" coords="963,296,1136,339"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="915,315,950,317,944,317,915,320"/>
+<area shape="rect" id="Node000012" href="$class_u_dk_gameplay_ability___launched.html#ab15dff87d1d36284dd944d2d219e7446" title=" " alt="" coords="1184,288,1386,347"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="1136,315,1171,317,1166,317,1136,320"/>
+</map>

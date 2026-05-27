@@ -1,0 +1,9 @@
+<map id="ADkTargetActor_BlackHole::SetGenericTeamId" name="ADkTargetActor_BlackHole::SetGenericTeamId">
+<area shape="rect" id="Node000001" title="Set the team ID for this actor." alt="" coords="716,13,898,56"/>
+<area shape="rect" id="Node000002" href="$class_a_dk_target_actor___black_hole.html#ab8eae729f7686cac7f6e7befa63ebd96" title="Configures the black hole&#39;s parameters." alt="" coords="487,13,668,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="698,35,669,37,669,32,704,35"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___blackhole.html#a6acbfd86a46e41d81e02bac53acdb49e" title="Callback for when the target data is received from the ground pick task. Place the actual black hole." alt="" coords="231,5,439,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="469,35,440,37,439,32,474,35"/>
+<area shape="rect" id="Node000004" href="$class_u_dk_gameplay_ability___blackhole.html#aa5f12a32743c01149c795c00b5139406" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="5,13,183,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="212,35,183,37,183,32,218,34"/>
+</map>

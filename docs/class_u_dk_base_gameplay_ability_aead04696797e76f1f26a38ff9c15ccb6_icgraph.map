@@ -1,0 +1,7 @@
+<map id="UDkBaseGameplayAbility::GetCachedAvatarCharacter" name="UDkBaseGameplayAbility::GetCachedAvatarCharacter">
+<area shape="rect" id="Node000001" title="Caches a pointer to the avatar character for quick access in ability logic." alt="" coords="451,5,641,48"/>
+<area shape="rect" id="Node000002" href="$class_u_dk_base_gameplay_ability.html#ae309676a796ff79a072e5ce8db61e425" title="Applies a push to the owning actor in the given direction and strength." alt="" coords="230,5,403,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="433,27,403,29,403,24,438,27"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___launched.html#ad18768af7379390b6bbca4766c411710" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="5,5,182,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,27,182,29,182,24,217,26"/>
+</map>

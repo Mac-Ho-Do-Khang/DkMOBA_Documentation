@@ -1,0 +1,91 @@
+<map id="ADkPlayerControllerBase" name="ADkPlayerControllerBase">
+<area shape="rect" id="Node000001" title="Base player controller that manages team assignment, input setup, and the gameplay HUD widget." alt="" coords="1794,89,1965,116"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="1492,5,1615,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1629,22,1699,31,1771,48,1817,66,1857,89,1852,89,1815,71,1770,53,1698,37,1631,27"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="627,59,815,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="830,72,1796,98,1792,102,831,77"/>
+<area shape="rect" id="Node000005" href="$class_a_dk_character_base.html" title="Base character class shared by all characters in the game." alt="" coords="1099,221,1234,248"/>
+<area shape="poly" id="edge7_Node000005_Node000003" title=" " alt="" coords="829,86,950,110,1001,124,1038,139,1051,152,1063,166,1102,195,1142,220,1137,221,1100,200,1059,170,1047,156,1035,144,1000,129,948,115,831,91"/>
+<area shape="rect" id="Node000004" href="$class_a_dk_player_character.html" title="Playable character class controlled by a human player." alt="" coords="1482,184,1624,211"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1616,177,1833,115,1828,118,1618,182"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1248,224,1485,203,1480,205,1250,229"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="250,365,337,392"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="351,378,479,377,651,367,746,356,844,341,942,321,1036,293,1092,270,1143,247,1138,250,1094,275,1038,299,943,326,845,347,747,362,651,372,479,382,354,383"/>
+<area shape="rect" id="Node000035" href="$class_a_dk_storm_core.html" title="The central gameplay actor that moves along the map based on team influence, determining the match ou..." alt="" coords="666,400,776,427"/>
+<area shape="poly" id="edge48_Node000035_Node000006" title=" " alt="" coords="351,381,667,407,663,411,353,386"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="642,248,800,275"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="814,254,1036,241,1101,239,1097,241,1037,247,816,259"/>
+<area shape="rect" id="Node000008" href="$class_i_dk_render_actor_target_interface.html" title="Interface for actors that can serve as rendering targets in the scene capture system." alt="" coords="620,299,822,325"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="825,293,1036,257,1101,247,1097,249,1037,263,827,298"/>
+<area shape="rect" id="Node000009" href="$class_u_dk_ability_system_component.html" title="Custom Ability System Component extending GAS with project&#45;specific initialization,..." alt="" coords="623,197,819,224"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="805,225,856,231,985,236,1101,236,1097,239,985,242,855,236,807,230"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="204,244,383,271"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="397,244,624,220,620,223,400,248"/>
+<area shape="rect" id="Node000011" href="$class_u_dk_primary_d_a___ability_system_generics.html" title="Primary Data Asset that centralizes shared Ability System configuration for all characters." alt="" coords="193,177,393,220"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="408,199,624,206,620,210,410,204"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="5,185,144,212"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="158,197,194,197,190,200,161,201"/>
+<area shape="rect" id="Node000013" href="$class_u_dk_attribute_set.html" title="Attribute set containing core gameplay attributes shared by all characters." alt="" coords="662,125,780,152"/>
+<area shape="poly" id="edge13_Node000005_Node000013" title=" " alt="" coords="793,154,856,168,1102,221,1097,223,855,173,794,159"/>
+<area shape="rect" id="Node000015" href="$class_u_dk_player_attribute_set.html" title="Attribute set extending the base set with player&#45;exclusive progression attributes." alt="" coords="1089,129,1244,156"/>
+<area shape="poly" id="edge16_Node000015_Node000013" title=" " alt="" coords="794,137,1091,141,1086,143,796,142"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="243,125,343,152"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="358,136,664,137,660,141,360,141"/>
+<area shape="poly" id="edge15_Node000004_Node000015" title=" " alt="" coords="1259,153,1485,186,1480,188,1260,158"/>
+<area shape="rect" id="Node000016" href="$class_u_dk_inventory_component.html" title="Actor component managing the player&#39;s inventory of shop items and their associated abilities." alt="" coords="636,535,806,561"/>
+<area shape="poly" id="edge17_Node000004_Node000016" title=" " alt="" coords="776,527,896,484,1036,430,1320,304,1525,210,1521,213,1322,309,1038,434,898,489,779,531"/>
+<area shape="rect" id="Node000024" href="$class_u_dk_shop_widget.html" title="Widget displaying the shop&#39;s item catalog and crafting combination tree." alt="" coords="1107,836,1226,863"/>
+<area shape="poly" id="edge31_Node000024_Node000016" title=" " alt="" coords="820,551,885,558,949,569,1003,584,1024,594,1039,605,1056,632,1062,658,1059,685,1053,711,1046,737,1043,763,1047,789,1063,816,1083,832,1109,844,1104,844,1080,836,1059,819,1042,791,1038,764,1041,737,1048,710,1054,684,1056,659,1051,634,1035,608,1021,598,1001,589,948,574,884,563,821,556"/>
+<area shape="rect" id="Node000026" href="$class_u_dk_inventory_widget.html" title="Widget displaying the player&#39;s full inventory as a grid of UDkInventoryItemWidget slots." alt="" coords="1095,887,1238,913"/>
+<area shape="poly" id="edge36_Node000026_Node000016" title=" " alt="" coords="736,573,757,607,784,645,817,683,857,712,882,722,905,725,950,718,972,714,994,714,1016,721,1039,737,1051,754,1056,771,1052,806,1048,840,1052,857,1063,873,1078,884,1097,895,1092,894,1075,889,1059,876,1047,859,1043,841,1047,806,1051,772,1046,756,1035,741,1014,726,993,719,973,720,951,723,906,730,881,727,854,717,814,686,779,649,752,610,735,578"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="228,535,358,561"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="373,545,638,546,634,550,374,551"/>
+<area shape="rect" id="Node000018" href="$class_u_dk_gameplay_widget.html" title="Root HUD widget displayed during gameplay, aggregating all player&#45;facing UI panels." alt="" coords="1479,832,1627,859"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="1564,816,1870,118,1875,115,1569,820"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="243,788,343,815"/>
+<area shape="poly" id="edge20_Node000018_Node000019" title=" " alt="" coords="307,773,351,704,381,665,416,630,463,589,504,560,549,539,610,520,669,511,770,502,1038,490,1179,489,1304,493,1401,503,1435,511,1457,521,1476,543,1493,578,1521,670,1541,764,1552,833,1548,830,1536,765,1516,671,1488,580,1471,546,1453,525,1433,516,1400,508,1304,498,1179,494,1039,495,770,507,670,516,611,525,551,544,507,564,467,593,419,634,385,669,355,707,311,776"/>
+<area shape="rect" id="Node000020" href="$class_u_dk_value_gauge_widget.html" title="Widget displaying a value and its maximum as a progress bar and optional text label." alt="" coords="866,619,1026,645"/>
+<area shape="poly" id="edge22_Node000020_Node000019" title=" " alt="" coords="320,776,364,744,416,715,474,693,535,675,658,650,772,636,868,632,864,634,772,641,658,655,536,680,476,698,418,720,366,749,323,780"/>
+<area shape="rect" id="Node000021" href="$class_u_dk_stats_gauge_widget.html" title="Widget that displays a single gameplay attribute&#39;s current value alongside its icon." alt="" coords="867,652,1025,679"/>
+<area shape="poly" id="edge24_Node000021_Node000019" title=" " alt="" coords="338,779,417,752,538,723,661,700,869,672,864,675,662,705,540,728,418,757,341,784"/>
+<area shape="poly" id="edge28_Node000024_Node000019" title=" " alt="" coords="358,800,652,811,1037,833,1109,842,1104,843,1036,839,652,817,359,806"/>
+<area shape="rect" id="Node000025" href="$class_u_dk_item_tree_widget.html" title="Widget that renders an item crafting tree as a graph of nodes connected by Bézier splines." alt="" coords="650,737,792,764"/>
+<area shape="poly" id="edge30_Node000025_Node000019" title=" " alt="" coords="357,789,417,780,652,756,648,759,418,785,359,793"/>
+<area shape="poly" id="edge33_Node000026_Node000019" title=" " alt="" coords="354,817,473,848,611,875,744,889,877,896,1097,901,1092,902,877,902,744,894,610,880,471,853,355,822"/>
+<area shape="rect" id="Node000027" href="$class_u_dk_inventory_context_menu_widget.html" title="Contextual popup widget offering Use and Sell actions for a selected inventory item." alt="" coords="610,940,832,967"/>
+<area shape="poly" id="edge35_Node000027_Node000019" title=" " alt="" coords="313,825,358,875,387,900,418,919,465,936,514,948,563,954,612,958,607,959,563,959,513,953,463,941,416,924,383,904,354,879,312,830"/>
+<area shape="rect" id="Node000030" href="$class_u_dk_actor_renderer_widget.html" title="Abstract widget that manages a world&#45;space render actor and displays its output in a UI image." alt="" coords="634,1191,808,1217"/>
+<area shape="poly" id="edge40_Node000030_Node000019" title=" " alt="" coords="298,828,309,891,329,970,344,1011,364,1052,389,1089,419,1122,468,1155,524,1178,581,1192,637,1202,631,1202,580,1197,522,1183,466,1160,416,1126,385,1093,360,1055,340,1014,324,972,303,892,296,833"/>
+<area shape="rect" id="Node000034" href="$class_u_dk_match_stat_widget.html" title="Widget displaying the match progress bar and per&#45;team influence counts." alt="" coords="1092,535,1241,561"/>
+<area shape="poly" id="edge46_Node000034_Node000019" title=" " alt="" coords="310,774,354,721,383,694,416,671,474,648,554,630,649,615,749,603,1036,577,1118,561,1114,563,1037,583,750,608,650,620,555,635,475,654,419,676,387,698,358,725,314,777"/>
+<area shape="rect" id="Node000036" href="$class_u_dk_gameplay_menu_widget.html" title="In&#45;game pause and end&#45;screen menu widget providing Resume, Main Menu, and Quit buttons." alt="" coords="856,1092,1036,1119"/>
+<area shape="poly" id="edge50_Node000036_Node000019" title=" " alt="" coords="301,828,316,877,338,935,372,992,394,1018,419,1039,470,1069,526,1091,584,1106,644,1116,702,1120,758,1121,858,1118,853,1119,758,1127,702,1126,643,1121,583,1111,524,1096,468,1074,416,1044,390,1022,368,996,333,937,310,879,299,833"/>
+<area shape="rect" id="Node000037" href="$class_u_dk_crosshair_widget.html" title="Widget that displays and positions an aiming crosshair based on the player&#39;s current aim target." alt="" coords="874,1032,1019,1059"/>
+<area shape="poly" id="edge52_Node000037_Node000019" title=" " alt="" coords="309,826,354,894,384,930,419,961,473,993,532,1017,594,1035,656,1046,717,1052,775,1054,876,1053,871,1054,775,1059,717,1057,655,1051,592,1040,530,1022,471,998,416,965,380,933,350,897,308,831"/>
+<area shape="poly" id="edge21_Node000018_Node000020" title=" " alt="" coords="1041,625,1154,632,1214,641,1273,657,1315,675,1357,696,1434,745,1497,793,1540,832,1534,831,1493,797,1431,749,1354,701,1313,680,1271,663,1213,647,1153,637,1042,631"/>
+<area shape="poly" id="edge23_Node000018_Node000021" title=" " alt="" coords="1037,686,1048,710,1049,732,1051,751,1062,767,1094,785,1139,796,1192,802,1251,806,1366,808,1416,810,1455,815,1512,831,1507,832,1455,820,1416,815,1366,813,1250,811,1192,808,1138,801,1092,790,1059,771,1046,752,1044,732,1043,711,1035,691"/>
+<area shape="rect" id="Node000022" href="$class_u_dk_ability_list_view.html" title="List view widget that populates and displays a set of ability gauge entries." alt="" coords="1099,953,1234,980"/>
+<area shape="poly" id="edge25_Node000018_Node000022" title=" " alt="" coords="1248,964,1349,953,1403,941,1454,923,1479,909,1503,891,1538,860,1543,857,1506,895,1482,913,1456,928,1404,946,1350,958,1249,969"/>
+<area shape="rect" id="Node000023" title=" " alt="" coords="680,991,762,1017"/>
+<area shape="poly" id="edge26_Node000022_Node000023" title=" " alt="" coords="777,997,1036,976,1102,972,1096,973,1037,981,777,1002"/>
+<area shape="poly" id="edge27_Node000018_Node000024" title=" " alt="" coords="1241,846,1481,846,1476,847,1242,851"/>
+<area shape="poly" id="edge29_Node000024_Node000025" title=" " alt="" coords="807,757,947,773,1005,782,1038,791,1051,803,1062,815,1109,837,1103,837,1059,820,1047,807,1035,796,1004,788,946,779,808,762"/>
+<area shape="poly" id="edge32_Node000018_Node000026" title=" " alt="" coords="1253,896,1351,890,1454,875,1514,860,1519,859,1456,880,1351,895,1254,901"/>
+<area shape="poly" id="edge34_Node000026_Node000027" title=" " alt="" coords="847,956,941,954,1036,943,1088,929,1132,915,1137,913,1090,934,1037,948,941,959,848,962"/>
+<area shape="rect" id="Node000028" href="$struct_f_dk_inventory_item_handle.html" title="Lightweight handle uniquely identifying an inventory item instance within the inventory." alt="" coords="637,839,805,865"/>
+<area shape="poly" id="edge37_Node000026_Node000028" title=" " alt="" coords="820,859,1037,881,1097,891,1091,891,1036,887,820,864"/>
+<area shape="rect" id="Node000029" href="$class_u_dk_skeletal_mesh_actor_renderer_widget.html" title="Widget that spawns and manages a ADkSkeletalMeshActorRenderer to display a skeletal mesh inside the U..." alt="" coords="1061,1183,1272,1225"/>
+<area shape="poly" id="edge38_Node000018_Node000029" title=" " alt="" coords="1287,1204,1331,1199,1375,1188,1416,1170,1453,1145,1482,1112,1505,1074,1522,1033,1534,991,1546,913,1550,861,1554,857,1552,914,1539,992,1527,1035,1510,1076,1487,1115,1457,1149,1419,1175,1376,1193,1332,1204,1288,1210"/>
+<area shape="poly" id="edge39_Node000029_Node000030" title=" " alt="" coords="823,1201,1063,1204,1058,1204,823,1207"/>
+<area shape="poly" id="edge41_Node000030_Node000030" title=" " alt="" coords="681,1173,695,1167,721,1164,745,1166,760,1172,765,1182,757,1193,754,1188,759,1181,756,1176,744,1171,721,1169,696,1172,683,1178"/>
+<area shape="rect" id="Node000031" href="$class_a_dk_skeletal_mesh_actor_renderer.html" title="Specialization of ADkActorRenderer that renders a configurable skeletal mesh with an animation bluepr..." alt="" coords="616,1241,826,1268"/>
+<area shape="poly" id="edge42_Node000029_Node000031" title=" " alt="" coords="841,1248,937,1242,1036,1231,1075,1226,1080,1226,1037,1236,937,1247,842,1254"/>
+<area shape="rect" id="Node000032" href="$class_a_dk_actor_renderer.html" title="Actor that captures its surroundings into a render target using a Scene Capture Component." alt="" coords="228,1241,359,1268"/>
+<area shape="poly" id="edge43_Node000031_Node000032" title=" " alt="" coords="374,1252,618,1255,613,1255,374,1257"/>
+<area shape="rect" id="Node000033" title=" " alt="" coords="44,1241,105,1268"/>
+<area shape="poly" id="edge44_Node000032_Node000033" title=" " alt="" coords="120,1252,230,1253,225,1256,121,1257"/>
+<area shape="poly" id="edge45_Node000018_Node000034" title=" " alt="" coords="1256,544,1306,550,1359,561,1411,580,1457,610,1481,635,1501,664,1530,728,1546,788,1553,833,1548,830,1541,789,1525,730,1497,667,1477,639,1453,614,1408,585,1357,566,1305,555,1257,550"/>
+<area shape="poly" id="edge47_Node000034_Node000035" title=" " alt="" coords="782,429,1122,533,1117,535,782,434"/>
+<area shape="poly" id="edge49_Node000018_Node000036" title=" " alt="" coords="1052,1118,1146,1122,1198,1120,1252,1115,1306,1104,1359,1088,1408,1065,1453,1035,1474,1016,1492,993,1519,942,1537,894,1547,861,1551,857,1542,896,1524,944,1496,996,1478,1019,1457,1039,1411,1070,1361,1093,1307,1109,1253,1120,1199,1126,1146,1127,1052,1123"/>
+<area shape="poly" id="edge51_Node000018_Node000037" title=" " alt="" coords="1034,1050,1128,1051,1237,1041,1293,1030,1350,1015,1403,994,1453,966,1484,941,1509,911,1543,861,1547,858,1513,914,1487,944,1457,970,1406,998,1351,1020,1295,1036,1237,1046,1128,1056,1035,1056"/>
+</map>

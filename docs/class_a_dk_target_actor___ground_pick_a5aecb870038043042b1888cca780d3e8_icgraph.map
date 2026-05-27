@@ -1,0 +1,7 @@
+<map id="ADkTargetActor_GroundPick::SetTraceDistance" name="ADkTargetActor_GroundPick::SetTraceDistance">
+<area shape="rect" id="Node000001" title="Sets the distance for the trace from the camera view." alt="" coords="246,39,435,81"/>
+<area shape="rect" id="Node000002" href="$class_u_dk_gameplay_ability___blackhole.html#aa5f12a32743c01149c795c00b5139406" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="13,5,190,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,45,191,42,191,36,233,44"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___ground_blast.html#a76ec248ede888282ef867716f337e94b" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="5,72,198,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,76,199,82,198,77,233,75"/>
+</map>

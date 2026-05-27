@@ -1,0 +1,23 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,213,132,240"/>
+<area shape="rect" id="Node000001" href="$class_u_dk_base_gameplay_ability.html" title="Base Gameplay Ability class providing shared utility functions for all abilities in the project." alt="" coords="180,213,353,240"/>
+<area shape="poly" id="edge79_Node000000_Node000001" title=" " alt="" coords="146,224,181,225,177,228,148,229"/>
+<area shape="rect" id="Node000002" href="$class_u_dk_gameplay_ability___blackhole.html" title="Gameplay Ability that lets the player aim and trigger a black hole effect." alt="" coords="424,5,568,48"/>
+<area shape="poly" id="edge80_Node000001_Node000002" title=" " alt="" coords="280,198,328,129,361,91,399,58,426,45,422,49,403,62,365,95,332,132,285,202"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___combo.html" title="Gameplay Ability implementing a chained melee combo attack system." alt="" coords="424,72,568,115"/>
+<area shape="poly" id="edge81_Node000001_Node000003" title=" " alt="" coords="293,201,341,162,400,124,428,114,423,117,402,129,344,167,296,205"/>
+<area shape="rect" id="Node000004" href="$class_u_dk_gameplay_ability___ground_blast.html" title="Gameplay Ability that lets the player aim and trigger an area&#45;of&#45;effect ground blast." alt="" coords="424,139,568,181"/>
+<area shape="poly" id="edge82_Node000001_Node000004" title=" " alt="" coords="329,206,426,179,422,182,331,211"/>
+<area shape="rect" id="Node000005" href="$class_u_dk_gameplay_ability___laser.html" title="Gameplay Ability that fires a continuous laser beam consuming mana each tick." alt="" coords="424,205,568,248"/>
+<area shape="poly" id="edge83_Node000001_Node000005" title=" " alt="" coords="368,224,427,226,421,228,369,229"/>
+<area shape="rect" id="Node000006" href="$class_u_dk_gameplay_ability___shoot.html" title="Gameplay Ability that spawns and fires a projectile from the owning character." alt="" coords="424,272,568,315"/>
+<area shape="poly" id="edge84_Node000001_Node000006" title=" " alt="" coords="330,242,427,272,421,273,330,248"/>
+<area shape="rect" id="Node000007" href="$class_u_dk_gameplay_ability___upper_cut.html" title="Gameplay Ability implementing a chained upper&#45;cut attack that launches hit targets into the air." alt="" coords="424,339,568,381"/>
+<area shape="poly" id="edge85_Node000001_Node000007" title=" " alt="" coords="295,248,344,287,402,324,428,338,423,338,400,329,341,291,294,253"/>
+<area shape="rect" id="Node000008" href="$class_u_dk_passive_gameplay_ability.html" title=" " alt="" coords="401,405,591,432"/>
+<area shape="poly" id="edge86_Node000001_Node000008" title=" " alt="" coords="283,251,331,322,364,359,402,391,427,405,421,405,400,396,360,363,326,325,281,256"/>
+<area shape="rect" id="Node000009" href="$class_u_dk_gameplay_ability___die.html" title="Passive Gameplay Ability triggered when the owning character&#39;s health reaches zero." alt="" coords="639,376,810,403"/>
+<area shape="poly" id="edge87_Node000008_Node000009" title=" " alt="" coords="607,402,636,401,641,400,607,407"/>
+<area shape="rect" id="Node000010" href="$class_u_dk_gameplay_ability___launched.html" title="Passive Gameplay Ability that applies a launch impulse to the owning character when activated." alt="" coords="653,427,796,469"/>
+<area shape="poly" id="edge88_Node000008_Node000010" title=" " alt="" coords="607,430,655,439,650,439,607,436"/>
+</map>

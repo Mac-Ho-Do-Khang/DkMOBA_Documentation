@@ -1,0 +1,13 @@
+<map id="UDkAbilitySystemStatics::GetCameraShakeGameplayCueTag" name="UDkAbilitySystemStatics::GetCameraShakeGameplayCueTag">
+<area shape="rect" id="Node000001" title="Gets the gameplay tag associated with the camera shake gameplay cue." alt="" coords="748,55,986,97"/>
+<area shape="rect" id="Node000002" href="$class_u_dk_gameplay_ability___blackhole.html#a6ace635e944f3f5e46062e5c0810c5c0" title="Callback for when the target data is received from the black hole target actor. Apply damage and effe..." alt="" coords="487,5,700,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="730,56,701,53,701,48,735,56"/>
+<area shape="rect" id="Node000005" href="$class_u_dk_gameplay_ability___ground_blast.html#a94a15cafbe21b4e4d84f7722be46d231" title="Callback function for when the ground pick target data is confirmed by the player." alt="" coords="500,88,687,147"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="735,96,688,106,687,101,730,97"/>
+<area shape="rect" id="Node000003" href="$class_u_dk_gameplay_ability___blackhole.html#a6acbfd86a46e41d81e02bac53acdb49e" title="Callback for when the target data is received from the ground pick task. Place the actual black hole." alt="" coords="231,5,439,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="469,35,440,37,439,32,474,34"/>
+<area shape="rect" id="Node000004" href="$class_u_dk_gameplay_ability___blackhole.html#aa5f12a32743c01149c795c00b5139406" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="5,13,183,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="212,36,184,37,182,32,217,34"/>
+<area shape="rect" id="Node000006" href="$class_u_dk_gameplay_ability___ground_blast.html#a76ec248ede888282ef867716f337e94b" title="Overrides the base implementation to define the logic for activating this combo ability." alt="" coords="239,96,431,139"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="482,117,431,120,431,115,487,117"/>
+</map>
